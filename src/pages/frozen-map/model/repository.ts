@@ -1,4 +1,4 @@
-import {APP_CONFIG} from '@/shared/config'
+import {APP_CONFIG, getBundledPlanUrl, getPlanRawUrl} from '@/shared/config'
 
 import type {MapPlanSnapshot} from './types'
 import {createDefaultPlanSnapshot, parsePlanSnapshot, validatePlanSnapshot} from './validation'
@@ -45,8 +45,8 @@ function getGitHubContentsUrl(): string {
 }
 
 /**
- * Репозиторий поверх GitHub Contents API + локальный черновик в localStorage.
- * Перед публикацией выполняет строгую верификацию схемы `plan.json` v3.
+ * Репозиторий: чтение plan.json с raw.githubusercontent.com / сборки,
+ * публикация через GitHub Contents API + локальный черновик в localStorage.
  */
 export class GitHubMapPlanRepository implements MapPlanRepository {
     private readonly storageKey: string
@@ -67,49 +67,103 @@ export class GitHubMapPlanRepository implements MapPlanRepository {
         }
     }
 
+    private async fetchPlainJsonUrl(
+        url: string,
+        useConditionalEtag: boolean,
+    ): Promise<{changed: boolean; snapshot: MapPlanSnapshot | null; notModified: boolean}> {
+        const headers: Record<string, string> = {}
+        if (useConditionalEtag && this.lastEtag) {
+            headers['If-None-Match'] = this.lastEtag
+        }
+
+        const response = await fetch(url, {cache: 'no-store', headers})
+
+        if (response.status === 304) {
+            return {changed: false, snapshot: null, notModified: true}
+        }
+        if (!response.ok) {
+            return {changed: false, snapshot: null, notModified: false}
+        }
+
+        const etag = response.headers.get('etag')
+        if (etag) {
+            this.lastEtag = etag
+        }
+
+        const jsonText = await response.text()
+        const snapshot = parsePlanSnapshot(JSON.parse(jsonText))
+        return {changed: Boolean(snapshot), snapshot, notModified: false}
+    }
+
+    private async fetchFromGitHubApi(useConditionalEtag: boolean): Promise<{
+        changed: boolean
+        snapshot: MapPlanSnapshot | null
+        notModified: boolean
+    }> {
+        const url = `${getGitHubContentsUrl()}?ref=${APP_CONFIG.github.branch}`
+        const headers: Record<string, string> = {
+            Accept: 'application/vnd.github+json',
+        }
+        if (useConditionalEtag && this.lastEtag) {
+            headers['If-None-Match'] = this.lastEtag
+        }
+
+        const response = await fetch(url, {
+            cache: 'no-store',
+            headers,
+        })
+
+        if (response.status === 304) {
+            return {changed: false, snapshot: null, notModified: true}
+        }
+        if (!response.ok) {
+            return {changed: false, snapshot: null, notModified: false}
+        }
+
+        const etag = response.headers.get('etag')
+        if (etag) {
+            this.lastEtag = etag
+        }
+
+        const data: unknown = await response.json()
+        if (!isRecord(data) || typeof data.content !== 'string') {
+            return {changed: false, snapshot: null, notModified: false}
+        }
+
+        const remoteSha = typeof data.sha === 'string' ? data.sha : null
+        if (useConditionalEtag && remoteSha && remoteSha === this.lastSha) {
+            return {changed: false, snapshot: null, notModified: true}
+        }
+        if (remoteSha) {
+            this.lastSha = remoteSha
+        }
+
+        const jsonText = decodeUtf8Base64(data.content)
+        const snapshot = parsePlanSnapshot(JSON.parse(jsonText))
+        return {changed: Boolean(snapshot), snapshot, notModified: false}
+    }
+
     private async fetchRemote(useConditionalEtag: boolean): Promise<{
         changed: boolean
         snapshot: MapPlanSnapshot | null
     }> {
         try {
-            const url = `${getGitHubContentsUrl()}?ref=${APP_CONFIG.github.branch}`
-            const headers: Record<string, string> = {
-                Accept: 'application/vnd.github+json',
-            }
-            if (useConditionalEtag && this.lastEtag) {
-                headers['If-None-Match'] = this.lastEtag
+            const sources = [getPlanRawUrl(), getBundledPlanUrl()]
+            for (const url of sources) {
+                const result = await this.fetchPlainJsonUrl(url, useConditionalEtag)
+                if (result.notModified) {
+                    return {changed: false, snapshot: null}
+                }
+                if (result.snapshot) {
+                    return result
+                }
             }
 
-            const response = await fetch(url, {
-                cache: 'no-store',
-                headers,
-            })
-
-            if (response.status === 304 || !response.ok) {
+            const apiResult = await this.fetchFromGitHubApi(useConditionalEtag)
+            if (apiResult.notModified) {
                 return {changed: false, snapshot: null}
             }
-
-            const etag = response.headers.get('etag')
-            if (etag) {
-                this.lastEtag = etag
-            }
-
-            const data: unknown = await response.json()
-            if (!isRecord(data) || typeof data.content !== 'string') {
-                return {changed: false, snapshot: null}
-            }
-
-            const remoteSha = typeof data.sha === 'string' ? data.sha : null
-            if (useConditionalEtag && remoteSha && remoteSha === this.lastSha) {
-                return {changed: false, snapshot: null}
-            }
-            if (remoteSha) {
-                this.lastSha = remoteSha
-            }
-
-            const jsonText = decodeUtf8Base64(data.content)
-            const snapshot = parsePlanSnapshot(JSON.parse(jsonText))
-            return {changed: Boolean(snapshot), snapshot}
+            return {changed: apiResult.changed, snapshot: apiResult.snapshot}
         } catch {
             return {changed: false, snapshot: null}
         }
@@ -119,8 +173,11 @@ export class GitHubMapPlanRepository implements MapPlanRepository {
         const {snapshot: remote} = await this.fetchRemote(false)
         const local = this.loadLocal()
 
-        if (preferRemote && remote) {
-            return remote
+        if (preferRemote) {
+            if (remote) {
+                return remote
+            }
+            return createDefaultPlanSnapshot()
         }
         if (local && remote) {
             return local.updatedAt >= remote.updatedAt ? local : remote

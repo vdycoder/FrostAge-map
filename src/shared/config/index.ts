@@ -19,3 +19,16 @@ export const APP_CONFIG = {
         center: 500,
     },
 } as const
+
+/** Публичный URL plan.json (без лимита REST API 60 req/h на IP). */
+export function getPlanRawUrl(): string {
+    const {owner, repo, branch, planFilePath} = APP_CONFIG.github
+    return `https://raw.githubusercontent.com/${owner}/${repo}/${branch}/${planFilePath}`
+}
+
+/** Копия plan.json из сборки GitHub Pages (fallback). */
+export function getBundledPlanUrl(): string {
+    const base = import.meta.env.BASE_URL ?? '/'
+    const normalized = base.endsWith('/') ? base : `${base}/`
+    return `${normalized}data/plan.json`
+}
