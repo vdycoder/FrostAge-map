@@ -1,8 +1,14 @@
 import {describe, expect, it} from 'vitest'
 
 import {FROZEN_ERA_NODES, TOP_15_ALLIANCES} from '../model/frozenEraSeed'
-import {parsePlanSnapshot, validatePlanSnapshot} from '../model/validation'
-import {applyNodeOverrides, computeAllianceStats, computeDayDiff, splitSquarePolygon} from './utils'
+import {parseCitiesSpec, parsePlanSnapshot, validatePlanSnapshot} from '../model/validation'
+import {
+    applyCitiesSpec,
+    applyNodeOverrides,
+    computeAllianceStats,
+    computeDayDiff,
+    splitSquarePolygon,
+} from './utils'
 
 describe('Frozen Era square map, Top-15, Diff & v3 validation', () => {
     it('содержит 169 квадратных территорий без турелей, с названиями, уровнями, бафами и сопротивлением', () => {
@@ -49,6 +55,33 @@ describe('Frozen Era square map, Top-15, Diff & v3 validation', () => {
         expect(stats['ally-1'].totalNodes).toBe(3)
         expect(stats['ally-1'].hasLevel6City).toBe(true)
         expect(stats['ally-1'].disconnectedNodeIds).toEqual([isolatedLv6!.id])
+    })
+
+    it('применяет файл-спецификацию data/cities.json поверх базовой сетки', () => {
+        const spec = parseCitiesSpec({
+            version: 1,
+            cities: [
+                {
+                    id: 'lv6-c7-r6',
+                    kind: 'stronghold',
+                    name: 'Бастион С43',
+                    production: 'Уголь +25%',
+                    requiredResistance: '14 500 RES',
+                    fireCrystalsPerHour: 150,
+                },
+                {id: 'unknown-city', name: 'Игнорируется'},
+            ],
+        })
+        expect(Object.keys(spec)).toEqual(['lv6-c7-r6'])
+        const applied = applyCitiesSpec(FROZEN_ERA_NODES, spec)
+        const target = applied.find((n) => n.id === 'lv6-c7-r6')
+        expect(target).toMatchObject({
+            kind: 'stronghold',
+            name: 'Бастион С43',
+            production: 'Уголь +25%',
+            requiredResistance: '14 500 RES',
+            fireCrystalsPerHour: 150,
+        })
     })
 
     it('применяет пользовательские правки названия, бафа и сопротивления города', () => {

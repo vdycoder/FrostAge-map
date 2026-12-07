@@ -1,4 +1,4 @@
-import {CheckCircle2, CloudUpload, ExternalLink, KeyRound} from 'lucide-react'
+import {CheckCircle2, CloudUpload, ExternalLink, KeyRound, RefreshCw} from 'lucide-react'
 import {useState} from 'react'
 
 import {APP_CONFIG} from '@/shared/config'
@@ -18,7 +18,12 @@ interface PublishDialogProps {
     open: boolean
     onOpenChange: (open: boolean) => void
     isPublishing: boolean
-    onPublish: (token: string) => Promise<{ok: boolean; error?: string}>
+    citiesDirty: boolean
+    onPublish: (
+        token: string,
+        forceOverwrite?: boolean,
+    ) => Promise<{ok: boolean; isConflict?: boolean; error?: string}>
+    onSyncFromGitHub: () => Promise<void>
 }
 
 function readStoredToken(): string {
@@ -30,27 +35,50 @@ function readStoredToken(): string {
 }
 
 /**
- * Диалог публикации текущего распределения городов в `data/plan.json`
- * на GitHub через Fine-grained Personal Access Token (хранится только в sessionStorage).
+ * Диалог публикации текущего распределения (`data/plan.json`) и при наличии правок
+ * спецификации городов (`data/cities.json`) на GitHub с защитой от конфликта версий SHA.
  */
-export function PublishDialog({open, onOpenChange, isPublishing, onPublish}: PublishDialogProps) {
+export function PublishDialog({
+    open,
+    onOpenChange,
+    isPublishing,
+    citiesDirty,
+    onPublish,
+    onSyncFromGitHub,
+}: PublishDialogProps) {
     const [token, setToken] = useState<string>(readStoredToken)
     const [error, setError] = useState<string | null>(null)
+    const [isConflict, setIsConflict] = useState(false)
     const [success, setSuccess] = useState(false)
+    const [isSyncing, setIsSyncing] = useState(false)
 
-    const handleSubmit = async () => {
+    const handleSubmit = async (forceOverwrite = false) => {
         setError(null)
+        setIsConflict(false)
         setSuccess(false)
         try {
             window.sessionStorage.setItem(APP_CONFIG.tokenSessionKey, token.trim())
         } catch {
             // Игнорируем ограничения приватного режима
         }
-        const result = await onPublish(token)
+        const result = await onPublish(token, forceOverwrite)
         if (result.ok) {
             setSuccess(true)
         } else {
+            setIsConflict(Boolean(result.isConflict))
             setError(result.error ?? 'Не удалось опубликовать карту.')
+        }
+    }
+
+    const handleSync = async () => {
+        setIsSyncing(true)
+        setError(null)
+        setIsConflict(false)
+        try {
+            await onSyncFromGitHub()
+            onOpenChange(false)
+        } finally {
+            setIsSyncing(false)
         }
     }
 
@@ -68,6 +96,12 @@ export function PublishDialog({open, onOpenChange, isPublishing, onPublish}: Pub
                             {APP_CONFIG.github.owner}/{APP_CONFIG.github.repo}/
                             {APP_CONFIG.github.planFilePath}
                         </code>
+                        {citiesDirty && (
+                            <>
+                                {' '}
+                                и обновлённую спеку <code>{APP_CONFIG.github.citiesFilePath}</code>
+                            </>
+                        )}
                         . Все игроки на главной странице <code>/</code> сразу увидят обновления.
                     </DialogDescription>
                 </DialogHeader>
@@ -86,6 +120,7 @@ export function PublishDialog({open, onOpenChange, isPublishing, onPublish}: Pub
                                 setToken(e.target.value)
                                 setSuccess(false)
                                 setError(null)
+                                setIsConflict(false)
                             }}
                             placeholder="github_pat_..."
                             autoComplete="off"
@@ -106,8 +141,33 @@ export function PublishDialog({open, onOpenChange, isPublishing, onPublish}: Pub
                     </div>
 
                     {error && (
-                        <div className="border-destructive/50 bg-destructive/15 rounded-md border px-3 py-2 text-xs text-red-200">
-                            {error}
+                        <div className="border-destructive/50 bg-destructive/15 space-y-2 rounded-md border px-3 py-2 text-xs text-red-200">
+                            <p>{error}</p>
+                            {isConflict && (
+                                <div className="flex flex-wrap gap-2 pt-1">
+                                    <Button
+                                        type="button"
+                                        size="sm"
+                                        variant="secondary"
+                                        disabled={isSyncing}
+                                        className="h-7 gap-1 text-xs"
+                                        onClick={() => void handleSync()}
+                                    >
+                                        <RefreshCw className="size-3" />
+                                        {isSyncing ? 'Загрузка...' : 'Обновить с GitHub'}
+                                    </Button>
+                                    <Button
+                                        type="button"
+                                        size="sm"
+                                        variant="destructive"
+                                        disabled={isPublishing}
+                                        className="h-7 text-xs"
+                                        onClick={() => void handleSubmit(true)}
+                                    >
+                                        Перезаписать всё равно
+                                    </Button>
+                                </div>
+                            )}
                         </div>
                     )}
 
@@ -129,7 +189,7 @@ export function PublishDialog({open, onOpenChange, isPublishing, onPublish}: Pub
                     <Button
                         type="button"
                         disabled={isPublishing || token.trim().length === 0}
-                        onClick={() => void handleSubmit()}
+                        onClick={() => void handleSubmit(false)}
                         className="gap-1.5"
                     >
                         <CloudUpload className="size-4" />

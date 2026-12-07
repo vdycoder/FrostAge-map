@@ -1,4 +1,5 @@
 import {
+    AlertTriangle,
     ArrowRight,
     CalendarClock,
     Compass,
@@ -12,6 +13,7 @@ import {
 import {Badge} from '@/shared/ui/badge'
 import {Button} from '@/shared/ui/button'
 
+import {getFurnaceRequirement} from '../model/captureRules'
 import {getSectorLabel} from '../model/frozenEraSeed'
 import type {Alliance, MapCaptureStep, MapNode, NodeDiffEntry} from '../model/types'
 import {formatCoords, formatNodeLevel, getNodeKindLabel} from '../utils/utils'
@@ -22,6 +24,7 @@ interface CityTooltipCardProps {
     prevAlliance: Alliance | null
     diffEntry: NodeDiffEntry | null
     captureStep: MapCaptureStep | null
+    hasAdjacencyViolation: boolean
     note: string
     readOnly: boolean
     onEdit: () => void
@@ -38,11 +41,13 @@ export function CityTooltipCard({
     prevAlliance,
     diffEntry,
     captureStep,
+    hasAdjacencyViolation,
     note,
     readOnly,
     onEdit,
     onClose,
 }: CityTooltipCardProps) {
+    const furnace = getFurnaceRequirement(node.kind, node.requiredResistance)
     return (
         <section
             aria-label={`Информация о городе ${node.name}`}
@@ -96,7 +101,33 @@ export function CityTooltipCard({
                             </span>
                         )}
                     </div>
+                    <div
+                        className={`mt-1 text-[11px] font-medium ${
+                            furnace.deficitAtMaxFurnace > 0
+                                ? 'text-amber-300'
+                                : furnace.minFurnaceLevel
+                                  ? 'text-orange-300'
+                                  : 'text-emerald-300'
+                        }`}
+                    >
+                        🔥 {furnace.label}
+                    </div>
+                    {furnace.riskyLabel && (
+                        <p className="mt-0.5 text-[10.5px] leading-snug text-amber-200/85">
+                            ⚠️ {furnace.riskyLabel}
+                        </p>
+                    )}
                 </div>
+
+                {hasAdjacencyViolation && (
+                    <div className="flex items-start gap-2 rounded-lg border border-yellow-400/50 bg-yellow-950/35 px-2.5 py-2 text-[11px] text-yellow-200">
+                        <AlertTriangle className="mt-0.5 size-3.5 shrink-0 text-yellow-400" />
+                        <span>
+                            Нет касания территории: для захвата {formatNodeLevel(node.level)} нужна
+                            смежная клетка этого альянса.
+                        </span>
+                    </div>
+                )}
 
                 <div className="border-border/70 bg-background/50 flex items-center justify-between gap-2 rounded-lg border px-2.5 py-2">
                     <span className="text-muted-foreground">Удерживает:</span>

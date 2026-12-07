@@ -5,6 +5,7 @@ on:
         branches: ['main']
         paths-ignore:
             - 'data/plan.json'
+            - 'data/cities.json'
     workflow_dispatch:
 
 permissions:

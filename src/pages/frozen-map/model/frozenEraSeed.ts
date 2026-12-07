@@ -1,3 +1,4 @@
+import {formatResistance, STRONGHOLD_RESISTANCE_BY_LEVEL} from './captureRules'
 import type {Alliance, MapNode, MapNodeKind, MapNodeLevel, MapSector} from './types'
 
 const SECTOR_LABELS: Record<MapSector, string> = {
@@ -46,12 +47,30 @@ export const FROZEN_GRID_SIZE = 13
 const GRID_CENTER = 6
 
 const LEVEL_SPECS: Record<Exclude<MapNodeLevel, 7>, LevelSpec> = {
-    6: {fireCrystalsPerHour: 120, requiredResistance: '~15 000+ RES'},
-    5: {fireCrystalsPerHour: 80, requiredResistance: '~12 000+ RES'},
-    4: {fireCrystalsPerHour: 55, requiredResistance: '~9 000–10 000 RES'},
-    3: {fireCrystalsPerHour: 35, requiredResistance: '~6 500–7 000 RES'},
-    2: {fireCrystalsPerHour: 20, requiredResistance: '~4 500–5 000 RES'},
-    1: {fireCrystalsPerHour: 10, requiredResistance: '3 000 RES'},
+    6: {
+        fireCrystalsPerHour: 120,
+        requiredResistance: formatResistance(STRONGHOLD_RESISTANCE_BY_LEVEL[6]),
+    },
+    5: {
+        fireCrystalsPerHour: 80,
+        requiredResistance: formatResistance(STRONGHOLD_RESISTANCE_BY_LEVEL[5]),
+    },
+    4: {
+        fireCrystalsPerHour: 55,
+        requiredResistance: formatResistance(STRONGHOLD_RESISTANCE_BY_LEVEL[4]),
+    },
+    3: {
+        fireCrystalsPerHour: 35,
+        requiredResistance: formatResistance(STRONGHOLD_RESISTANCE_BY_LEVEL[3]),
+    },
+    2: {
+        fireCrystalsPerHour: 20,
+        requiredResistance: formatResistance(STRONGHOLD_RESISTANCE_BY_LEVEL[2]),
+    },
+    1: {
+        fireCrystalsPerHour: 10,
+        requiredResistance: formatResistance(STRONGHOLD_RESISTANCE_BY_LEVEL[1]),
+    },
 }
 
 const CITY_NAME_PREFIXES = [
@@ -164,7 +183,7 @@ export function buildFrozenEraNodes(): MapNode[] {
                     territoryPolygon,
                     production: '+300 Кристаллов/ч · Контроль сервера',
                     bonusLabel: 'Максимальный обогрев +100% · Атака/Защита альянса +15%',
-                    requiredResistance: 'Требуется город Lv.6 + макс. RES',
+                    requiredResistance: 'Без сопротивления (нужен Lv.6)',
                     fireCrystalsPerHour: 300,
                     neighbors: [],
                 }
@@ -211,7 +230,8 @@ export function buildFrozenEraNodes(): MapNode[] {
                 production,
                 bonusLabel:
                     level === 6 ? `${production} · Доступ к Королевскому городу` : production,
-                requiredResistance: spec.requiredResistance,
+                requiredResistance:
+                    kind === 'stronghold' ? spec.requiredResistance : 'Без сопротивления',
                 fireCrystalsPerHour: crystals,
                 neighbors: [],
             }

@@ -28,6 +28,9 @@ export function useMapExport(svgRef: RefObject<SVGSVGElement | null>) {
                 if (viewportGroup) {
                     viewportGroup.setAttribute('transform', '')
                 }
+                for (const el of clone.querySelectorAll('[data-export-hide="true"]')) {
+                    el.remove()
+                }
 
                 const serialized = new XMLSerializer().serializeToString(clone)
                 const svgBlob = new Blob([serialized], {type: 'image/svg+xml;charset=utf-8'})

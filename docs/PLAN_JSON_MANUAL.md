@@ -215,3 +215,33 @@ git diff --quiet data/plan.json || (
 - `git diff --quiet data/plan.json` — проверяет, изменился ли файл `data/plan.json` (возвращает код `0`, если изменений нет, и `1`, если файл обновился; флаг `--quiet` подавляет вывод текста diff).
 - `|| (...)` — выполняет коммит и пуш только если файл действительно изменился (иначе скрипт спокойно завершается без ошибки пустого коммита).
 - `$(date +%F)` — подставляет текущую дату в формате `YYYY-MM-DD`.
+
+---
+
+## 7. Файл-спецификация городов `data/cities.json`
+
+Чтобы массово прописать реальные названия, бафы, типы и сопротивление всех 169 городов без правок через GUI, редактируйте файл **`data/cities.json`**:
+
+```json
+{
+    "version": 1,
+    "cities": [
+        {
+            "id": "lv6-c7-r6",
+            "level": 6,
+            "sector": "N",
+            "coords": "500:423",
+            "kind": "city",
+            "name": "Северный Цитадель",
+            "production": "+120 Кристаллов/ч · Обогрев VI +18%",
+            "requiredResistance": "15 000 RES",
+            "fireCrystalsPerHour": 120
+        }
+    ]
+}
+```
+
+- Поля `level`, `sector`, `coords` — справочные (для удобства поиска нужной клетки при редактировании).
+- Приложение автоматически применяет из `data/cities.json` поля `kind` (`"city"` | `"stronghold"` | `"royal_city"`), `name`, `production`, `requiredResistance`, `fireCrystalsPerHour`.
+- `data/cities.json` также добавлен в `paths-ignore` — пушить его можно так же отдельно (`git add data/cities.json && git commit ... && git push`), сайт подтянет обновлённые характеристики сразу без пересборки.
+

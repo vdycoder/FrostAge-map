@@ -8,6 +8,7 @@ import {
     FileJson,
     GitCompareArrows,
     Image as ImageIcon,
+    Pencil,
     Plus,
     RotateCcw,
     Search,
@@ -43,7 +44,8 @@ interface MapToolbarProps {
     hasUnderlay: boolean
     onReadOnlyChange: (readOnly: boolean) => void
     onSelectDate: (date: string) => void
-    onAddNextDay: () => void
+    onOpenAddDay: () => void
+    onOpenEditDay: () => void
     onRemoveActiveDay: () => void
     onShowDiffChange: (show: boolean) => void
     onZoomIn: () => void
@@ -98,7 +100,8 @@ export function MapToolbar({
     hasUnderlay,
     onReadOnlyChange,
     onSelectDate,
-    onAddNextDay,
+    onOpenAddDay,
+    onOpenEditDay,
     onRemoveActiveDay,
     onShowDiffChange,
     onZoomIn,
@@ -182,11 +185,22 @@ export function MapToolbar({
                                 size="sm"
                                 variant="secondary"
                                 className="h-8 gap-1 px-2.5 text-xs"
-                                onClick={onAddNextDay}
-                                title="Создать следующий день на основе текущего распределения"
+                                onClick={onOpenAddDay}
+                                title="Создать день с произвольной датой"
                             >
                                 <Plus className="size-3.5" />
                                 День
+                            </Button>
+                            <Button
+                                type="button"
+                                size="icon"
+                                variant="ghost"
+                                className="text-muted-foreground hover:text-foreground size-8"
+                                onClick={onOpenEditDay}
+                                aria-label="Редактировать дату и название дня"
+                                title="Редактировать дату и название дня"
+                            >
+                                <Pencil className="size-3.5" />
                             </Button>
                             {days.length > 1 && (
                                 <Button

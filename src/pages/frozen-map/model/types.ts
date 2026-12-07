@@ -58,6 +58,18 @@ export interface MapUnderlayConfig {
 }
 
 /**
+ * Запись из файла-спецификации городов `data/cities.json`.
+ */
+export interface CitySpecEntry {
+    id: string
+    kind?: MapNodeKind
+    name?: string
+    production?: string
+    requiredResistance?: string
+    fireCrystalsPerHour?: number
+}
+
+/**
  * Пользовательские правки параметров конкретного города (сохраняются локально и в plan.json).
  */
 export interface MapNodeOverride {

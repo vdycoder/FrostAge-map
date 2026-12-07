@@ -5,7 +5,7 @@
     "type": "module",
     "scripts": {
         "dev": "vite",
-        "build": "mkdir -p public/data && cp data/plan.json public/data/plan.json && tsc --noEmit && vite build",
+        "build": "mkdir -p public/data && cp data/plan.json data/cities.json public/data/ && tsc --noEmit && vite build",
         "preview": "vite preview",
         "test": "vitest run",
         "test:watch": "vitest",

@@ -1,6 +1,7 @@
 import {create} from 'zustand'
 
 import type {
+    CitySpecEntry,
     MapCaptureStep,
     MapDataStatus,
     MapDayPlan,
@@ -33,6 +34,10 @@ interface FrozenMapState {
     status: MapDataStatus
     errorMessage: string | null
     plan: MapPlanSnapshot
+    /** Спецификация городов из data/cities.json */
+    citiesSpec: Record<string, CitySpecEntry>
+    /** Флаг, что citiesSpec был импортирован локально и требует публикации */
+    citiesDirty: boolean
     /** ID города, для которого показан тултип по клику */
     tooltipNodeId: string | null
     /** ID города, открытого в модалке выбора альянса */
@@ -43,6 +48,7 @@ interface FrozenMapState {
     layers: MapLayers
 
     hydrate: (plan: MapPlanSnapshot) => void
+    setCitiesSpec: (spec: Record<string, CitySpecEntry>, dirty?: boolean) => void
     setStatus: (status: MapDataStatus, errorMessage?: string | null) => void
     setTitle: (title: string) => void
     setTooltipNodeId: (nodeId: string | null) => void
@@ -52,6 +58,7 @@ interface FrozenMapState {
 
     setActiveDate: (date: string) => void
     addNextDay: (customDate?: string, customLabel?: string) => void
+    updateActiveDayMeta: (nextDate: string, nextLabel: string) => {ok: boolean; error?: string}
     removeActiveDay: () => void
 
     assignNode: (nodeId: string, allianceId: string | null) => void
@@ -104,6 +111,8 @@ export const useMapStore = create<FrozenMapState>((set) => ({
     status: 'loading',
     errorMessage: null,
     plan: createDefaultPlanSnapshot(),
+    citiesSpec: {},
+    citiesDirty: false,
     tooltipNodeId: null,
     modalNodeId: null,
     readOnly: false,
@@ -117,6 +126,8 @@ export const useMapStore = create<FrozenMapState>((set) => ({
             errorMessage: null,
             plan,
         }),
+
+    setCitiesSpec: (citiesSpec, dirty = false) => set({citiesSpec, citiesDirty: dirty}),
 
     setStatus: (status, errorMessage = null) => set({status, errorMessage}),
 
@@ -168,6 +179,50 @@ export const useMapStore = create<FrozenMapState>((set) => ({
                 },
             }
         }),
+
+    updateActiveDayMeta: (nextDate, nextLabel) => {
+        let outcome: {ok: boolean; error?: string} = {ok: true}
+        set((state) => {
+            if (state.readOnly) {
+                outcome = {ok: false, error: 'Режим только для чтения.'}
+                return state
+            }
+            const trimmedDate = nextDate.trim()
+            if (!/^\d{4}-\d{2}-\d{2}$/.test(trimmedDate)) {
+                outcome = {ok: false, error: 'Укажите дату в формате ГГГГ-ММ-ДД.'}
+                return state
+            }
+            const conflict = state.plan.days.some(
+                (d) => d.date === trimmedDate && d.date !== state.plan.activeDate,
+            )
+            if (conflict) {
+                outcome = {ok: false, error: `День с датой ${trimmedDate} уже существует.`}
+                return state
+            }
+
+            const days = state.plan.days
+                .map((d) =>
+                    d.date === state.plan.activeDate
+                        ? {
+                              ...d,
+                              date: trimmedDate,
+                              label: nextLabel.trim() || d.label,
+                          }
+                        : d,
+                )
+                .sort((a, b) => a.date.localeCompare(b.date))
+
+            return {
+                plan: {
+                    ...state.plan,
+                    activeDate: trimmedDate,
+                    days,
+                    updatedAt: new Date().toISOString(),
+                },
+            }
+        })
+        return outcome
+    },
 
     removeActiveDay: () =>
         set((state) => {

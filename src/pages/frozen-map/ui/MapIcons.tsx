@@ -8,13 +8,12 @@ interface MapNodeIconProps {
     fillColor: string
     strokeColor: string
     isSelected: boolean
-    isDisconnected: boolean
 }
 
 /**
  * Векторные тактические иконки объектов Frozen Era:
  * Королевский город (восьмиугольная цитадель), Город (башня обогрева),
- * Укрепление (бронированный бункер), Турель (оборонительная башня).
+ * Раскопка цитадели (бронированный бункер).
  */
 export const MapNodeIcon = memo(function MapNodeIcon({
     kind,
@@ -22,7 +21,6 @@ export const MapNodeIcon = memo(function MapNodeIcon({
     fillColor,
     strokeColor,
     isSelected,
-    isDisconnected,
 }: MapNodeIconProps) {
     const baseRadius =
         kind === 'royal_city'
@@ -48,16 +46,6 @@ export const MapNodeIcon = memo(function MapNodeIcon({
                     stroke="#f8fafc"
                     strokeWidth={2.2}
                     strokeDasharray="4 3"
-                />
-            )}
-
-            {isDisconnected && (
-                <circle
-                    r={baseRadius + 4}
-                    fill="none"
-                    stroke="#ef4444"
-                    strokeWidth={2}
-                    strokeDasharray="2 2"
                 />
             )}
 

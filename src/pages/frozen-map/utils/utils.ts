@@ -1,5 +1,6 @@
 import type {
     Alliance,
+    CitySpecEntry,
     MapDayPlan,
     MapNode,
     MapNodeKind,
@@ -26,7 +27,7 @@ export interface AllianceStats {
 const NODE_KIND_LABELS: Record<MapNodeKind, string> = {
     royal_city: 'Королевский город',
     city: 'Город',
-    stronghold: 'Пост / Укрепление',
+    stronghold: 'Раскопка цитадели',
 }
 
 /**
@@ -199,6 +200,35 @@ export function buildUniqueEdges(nodes: readonly MapNode[]): Array<[MapNode, Map
     }
 
     return edges
+}
+
+/**
+ * Применяет файл-спецификацию городов `data/cities.json` поверх базовой сетки `13×13`.
+ */
+export function applyCitiesSpec(
+    nodes: readonly MapNode[],
+    specById: Record<string, CitySpecEntry>,
+): MapNode[] {
+    if (Object.keys(specById).length === 0) {
+        return [...nodes]
+    }
+    return nodes.map((node) => {
+        const spec = specById[node.id]
+        if (!spec) return node
+        const nextProduction = spec.production ?? node.production
+        return {
+            ...node,
+            kind: spec.kind ?? node.kind,
+            name: spec.name ?? node.name,
+            production: nextProduction,
+            bonusLabel:
+                node.level === 6 && !nextProduction.includes('Королевскому')
+                    ? `${nextProduction} · Доступ к Королевскому городу`
+                    : nextProduction,
+            requiredResistance: spec.requiredResistance ?? node.requiredResistance,
+            fireCrystalsPerHour: spec.fireCrystalsPerHour ?? node.fireCrystalsPerHour,
+        }
+    })
 }
 
 /**

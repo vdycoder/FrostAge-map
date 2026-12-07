@@ -1,6 +1,15 @@
-import {CalendarClock, Compass, Flame, Shield, ShieldAlert, Sparkles} from 'lucide-react'
+import {
+    AlertTriangle,
+    CalendarClock,
+    Compass,
+    Flame,
+    Shield,
+    ShieldAlert,
+    Sparkles,
+} from 'lucide-react'
 import {useState} from 'react'
 
+import {APP_CONFIG} from '@/shared/config'
 import {Badge} from '@/shared/ui/badge'
 import {Button} from '@/shared/ui/button'
 import {
@@ -16,12 +25,15 @@ import {Label} from '@/shared/ui/label'
 import {Select, SelectContent, SelectItem, SelectTrigger, SelectValue} from '@/shared/ui/select'
 import {Textarea} from '@/shared/ui/textarea'
 
+import {getFurnaceRequirement, hasValidCaptureAdjacency} from '../model/captureRules'
 import {getSectorLabel} from '../model/frozenEraSeed'
 import type {Alliance, MapCaptureStep, MapNode} from '../model/types'
 import {formatCoords, formatNodeLevel, getNodeKindLabel} from '../utils/utils'
 
 interface CityModalProps {
     node: MapNode | null
+    allNodes: readonly MapNode[]
+    assignments: Record<string, string>
     alliances: readonly Alliance[]
     assignedAllianceId: string | null
     captureStep: MapCaptureStep | null
@@ -44,6 +56,8 @@ const UNASSIGNED_VALUE = '__unassigned__'
  */
 export function CityModal({
     node,
+    allNodes,
+    assignments,
     alliances,
     assignedAllianceId,
     captureStep,
@@ -58,6 +72,18 @@ export function CityModal({
     )
     const [draftEvent, setDraftEvent] = useState<string>(captureStep?.event ?? '')
     const [draftNote, setDraftNote] = useState(note)
+
+    const furnace = node ? getFurnaceRequirement(node.kind, node.requiredResistance) : null
+    const draftAdjacencyWarning =
+        node && draftAllianceId
+            ? !hasValidCaptureAdjacency(
+                  node,
+                  draftAllianceId,
+                  assignments,
+                  allNodes,
+                  APP_CONFIG.captureRules.allowDiagonalAdjacency,
+              )
+            : false
 
     const handleConfirm = () => {
         if (!node) return
@@ -117,6 +143,26 @@ export function CityModal({
                                         </span>
                                     )}
                                 </div>
+                                {furnace && (
+                                    <div className="mt-1.5 space-y-0.5">
+                                        <div
+                                            className={`text-xs font-medium ${
+                                                furnace.deficitAtMaxFurnace > 0
+                                                    ? 'text-amber-300'
+                                                    : furnace.minFurnaceLevel
+                                                      ? 'text-orange-300'
+                                                      : 'text-emerald-300'
+                                            }`}
+                                        >
+                                            🔥 {furnace.label}
+                                        </div>
+                                        {furnace.riskyLabel && (
+                                            <p className="text-[11px] text-amber-200/85">
+                                                ⚠️ {furnace.riskyLabel}
+                                            </p>
+                                        )}
+                                    </div>
+                                )}
                             </div>
 
                             <div className="space-y-1.5">
@@ -155,6 +201,16 @@ export function CityModal({
                                         ))}
                                     </SelectContent>
                                 </Select>
+                                {draftAdjacencyWarning && (
+                                    <div className="flex items-start gap-2 rounded-md border border-yellow-400/50 bg-yellow-950/35 px-2.5 py-2 text-[11px] text-yellow-200">
+                                        <AlertTriangle className="mt-0.5 size-3.5 shrink-0 text-yellow-400" />
+                                        <span>
+                                            У выбранного альянса пока нет соседней клетки рядом с{' '}
+                                            {formatNodeLevel(node.level)}. Сохранить можно, на карте
+                                            появится метка «!».
+                                        </span>
+                                    </div>
+                                )}
                             </div>
 
                             <div className="space-y-2 rounded-lg border border-sky-500/30 bg-sky-950/20 p-3">
