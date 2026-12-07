@@ -34,6 +34,7 @@ interface MapCanvasProps {
     onPointerDown: (event: PointerEvent<SVGSVGElement>) => void
     onPointerMove: (event: PointerEvent<SVGSVGElement>) => void
     onPointerUp: (event: PointerEvent<SVGSVGElement>) => void
+    onHideLegend?: () => void
 }
 
 /**
@@ -62,6 +63,7 @@ export const MapCanvas = memo(function MapCanvas({
     onPointerDown,
     onPointerMove,
     onPointerUp,
+    onHideLegend,
 }: MapCanvasProps) {
     const allianceById = useMemo(() => {
         const map = new Map<string, Alliance>()
@@ -472,6 +474,41 @@ export const MapCanvas = memo(function MapCanvas({
                             stroke="#1e293b"
                             strokeWidth="1.2"
                         />
+                        {onHideLegend && (
+                            <g
+                                transform="translate(216, 8)"
+                                pointerEvents="all"
+                                className="cursor-pointer"
+                                role="button"
+                                aria-label="Скрыть легенду"
+                                onClick={(event) => {
+                                    event.stopPropagation()
+                                    onHideLegend()
+                                }}
+                                onPointerDown={(event) => event.stopPropagation()}
+                            >
+                                <rect
+                                    x="-4"
+                                    y="-6"
+                                    width="22"
+                                    height="22"
+                                    rx="5"
+                                    fill="#1e293b"
+                                    stroke="#334155"
+                                    strokeWidth="1"
+                                />
+                                <text
+                                    x="7"
+                                    y="9"
+                                    textAnchor="middle"
+                                    fill="#cbd5e1"
+                                    fontSize="14"
+                                    fontWeight="700"
+                                >
+                                    ×
+                                </text>
+                            </g>
+                        )}
                         <text x="10" y="18" fill="#f8fafc" fontSize="10.5" fontWeight="700">
                             {title.slice(0, 32)}
                         </text>

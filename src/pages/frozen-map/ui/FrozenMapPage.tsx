@@ -318,6 +318,7 @@ export function FrozenMapPage({
                         onPointerDown={handlePointerDown}
                         onPointerMove={handlePointerMove}
                         onPointerUp={handlePointerUp}
+                        onHideLegend={() => toggleLayer('showLegend')}
                     />
                     {tooltipNode && (
                         <CityTooltipCard
