@@ -8,8 +8,8 @@ export const APP_CONFIG = {
     storageKey: 'last-asylum-frozen-era-map-v2',
     tokenSessionKey: 'last-asylum-gh-token',
     github: {
-        owner: 'punkyopt-cpu',
-        repo: 'last-asylum-map',
+        owner: 'vdycoder',
+        repo: 'FrostAge-map',
         branch: 'main',
         planFilePath: 'data/plan.json',
     },
