@@ -2,7 +2,7 @@
     "version": 3,
     "title": "Сервер #43 — Распределение городов (Frozen Era)",
     "eraName": "Frozen Era (Snow Realm)",
-    "updatedAt": "2026-12-07T21:14:14.734565",
+    "updatedAt": "2026-12-07T21:22:28.622498",
     "activeDate": "2026-12-07",
     "days": [
         {
@@ -163,16 +163,15 @@
                 "lv2-c11-r2": "ally-2",
                 "lv2-c5-r2": "ally-2",
                 "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
                 "lv2-c2-r8": "ally-1",
                 "lv1-c11-r1": "ally-3",
-                "lv1-c1-r5": "ally-6",
+                "lv1-c1-r1": "ally-6",
                 "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
                 "lv2-c8-r2": "ally-2"
             },
@@ -194,13 +193,13 @@
                     "order": 4,
                     "event": "07:00 МСК · [UPS] Раскоп · Раскоп 1 (K1)"
                 },
-                "lv1-c1-r1": {
+                "lv1-c1-r3": {
                     "order": 5,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
                 },
-                "lv1-c1-r5": {
+                "lv1-c1-r1": {
                     "order": 6,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A5)"
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
                 },
                 "lv1-c1-r13": {
                     "order": 7,
@@ -214,17 +213,17 @@
                     "order": 9,
                     "event": "17:00 МСК · [ИоН] Город · Город 1 (A8)"
                 },
-                "lv1-c2-r13": {
+                "lv1-c1-r12": {
                     "order": 10,
-                    "event": "17:00 МСК · [Thor] Город · Город 1 (B13)"
+                    "event": "17:00 МСК · [Thor] Город · Город 1 (A12)"
                 },
                 "lv1-c1-r6": {
                     "order": 11,
                     "event": "18:00 МСК · [ИоН] Город · Город 1 (A6)"
                 },
-                "lv1-c1-r12": {
+                "lv1-c2-r13": {
                     "order": 12,
-                    "event": "18:00 МСК · [Thor] Город · Город 1 (A12)"
+                    "event": "18:00 МСК · [Thor] Город · Город 1 (B13)"
                 },
                 "lv1-c1-r10": {
                     "order": 13,
@@ -289,39 +288,36 @@
                 "lv2-c12-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
                 "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
                 "lv2-c9-r2": "ally-2",
                 "lv2-c4-r2": "ally-2",
                 "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
                 "lv2-c6-r2": "ally-2",
                 "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
                 "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
                 "lv2-c2-r8": "ally-1",
                 "lv1-c11-r1": "ally-3",
                 "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
                 "lv2-c8-r2": "ally-2",
                 "lv2-c2-r10": "ally-1",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-3",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
-                "lv1-c1-r5": "ally-6",
+                "lv1-c1-r1": "ally-6",
                 "lv2-c2-r7": "ally-6",
+                "lv1-c1-r5": "ally-13",
                 "lv2-c2-r11": "ally-14",
                 "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
-                "lv3-c10-r3": "ally-2"
+                "lv3-c10-r3": "ally-2",
+                "lv3-c11-r4": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -345,44 +341,48 @@
                     "order": 5,
                     "event": "07:00 МСК · [MMP] Раскоп · Раскоп 2 (B10)"
                 },
-                "lv1-c1-r1": {
+                "lv1-c1-r3": {
                     "order": 6,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv1-c1-r1": {
+                    "order": 7,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
                 },
                 "lv1-c1-r5": {
-                    "order": 7,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A5)"
-                },
-                "lv3-c8-r11": {
                     "order": 8,
-                    "event": "17:00 МСК · [MMP] Город · Город 3 (H11)"
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A5)"
+                },
+                "lv3-c6-r11": {
+                    "order": 9,
+                    "event": "17:00 МСК · [MMP] Город · Город 3 (F11)"
                 },
                 "lv3-c11-r6": {
-                    "order": 9,
+                    "order": 10,
                     "event": "17:00 МСК · [UPS] Город · Город 3 (K6)"
                 },
                 "lv3-c11-r10": {
-                    "order": 10,
+                    "order": 11,
                     "event": "17:00 МСК · [Hits] Город · Город 3 (K10)"
                 },
                 "lv2-c2-r7": {
-                    "order": 11,
+                    "order": 12,
                     "event": "17:00 МСК · [MTP] Город · Город 2 (B7)"
                 },
                 "lv2-c2-r11": {
-                    "order": 12,
+                    "order": 13,
                     "event": "17:00 МСК · [Thor] Город · Город 2 (B11)"
                 },
-                "lv3-c6-r11": {
-                    "order": 13,
-                    "event": "18:00 МСК · [MMP] Город · Город 3 (F11)"
+                "lv3-c8-r11": {
+                    "order": 14,
+                    "event": "18:00 МСК · [MMP] Город · Город 3 (H11)"
                 },
                 "lv3-c11-r8": {
-                    "order": 14,
+                    "order": 15,
                     "event": "18:00 МСК · [UPS] Город · Город 3 (K8)"
                 },
                 "lv3-c10-r11": {
-                    "order": 15,
+                    "order": 16,
                     "event": "18:00 МСК · [Hits] Город · Город 3 (J11)"
                 }
             }
@@ -439,51 +439,47 @@
                 "lv2-c12-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
                 "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
                 "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
                 "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
                 "lv2-c2-r8": "ally-1",
                 "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
                 "lv2-c8-r2": "ally-2",
                 "lv2-c2-r10": "ally-1",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
+                "lv1-c1-r5": "ally-13",
                 "lv2-c2-r11": "ally-14",
                 "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
                 "lv3-c10-r3": "ally-2",
+                "lv3-c11-r4": "ally-2",
                 "lv3-c9-r11": "ally-1",
-                "lv3-c7-r11": "ally-1",
+                "lv3-c5-r11": "ally-1",
                 "lv3-c11-r9": "ally-3",
-                "lv3-c11-r7": "ally-3",
+                "lv3-c11-r3": "ally-3",
                 "lv3-c11-r11": "ally-4",
+                "lv3-c7-r11": "ally-5",
                 "lv2-c6-r12": "ally-5",
-                "lv3-c5-r11": "ally-5",
-                "lv1-c1-r5": "ally-6",
-                "lv2-c12-r6": "ally-10",
+                "lv1-c1-r1": "ally-6",
+                "lv3-c11-r7": "ally-8",
+                "lv2-c12-r6": "ally-8",
                 "lv1-c11-r1": "ally-11",
+                "lv1-c8-r1": "ally-11",
+                "lv2-c7-r2": "ally-11",
                 "lv1-c1-r9": "ally-13",
                 "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2"
+                "lv3-c6-r3": "ally-2",
+                "lv3-c11-r5": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -507,49 +503,61 @@
                     "order": 5,
                     "event": "05:00 МСК · [MMP] Раскоп · Раскоп 3 (I11)"
                 },
-                "lv3-c7-r11": {
+                "lv3-c5-r11": {
                     "order": 6,
-                    "event": "05:00 МСК · [MMP] Раскоп · Раскоп 3 (G11)"
+                    "event": "05:00 МСК · [MMP] Раскоп · Раскоп 3 (E11)"
                 },
                 "lv3-c11-r9": {
                     "order": 7,
                     "event": "05:00 МСК · [UPS] Раскоп · Раскоп 3 (K9)"
                 },
-                "lv3-c11-r7": {
+                "lv3-c11-r3": {
                     "order": 8,
-                    "event": "05:00 МСК · [UPS] Раскоп · Раскоп 3 (K7)"
+                    "event": "05:00 МСК · [UPS] Раскоп · Раскоп 3 (K3)"
                 },
                 "lv3-c11-r11": {
                     "order": 9,
                     "event": "05:00 МСК · [Hits] Раскоп · Раскоп 3 (K11)"
                 },
-                "lv3-c5-r11": {
+                "lv3-c7-r11": {
                     "order": 10,
-                    "event": "05:00 МСК · [END] Раскоп · Раскоп 3 (E11)"
+                    "event": "05:00 МСК · [END] Раскоп · Раскоп 3 (G11)"
+                },
+                "lv3-c11-r7": {
+                    "order": 11,
+                    "event": "05:00 МСК · [BeAr] Раскоп · Раскоп 3 (K7)"
                 },
                 "lv2-c6-r12": {
-                    "order": 11,
+                    "order": 12,
                     "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (F12)"
                 },
+                "lv1-c1-r3": {
+                    "order": 13,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
                 "lv1-c1-r1": {
-                    "order": 12,
+                    "order": 14,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
                 },
-                "lv1-c1-r5": {
-                    "order": 13,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A5)"
-                },
                 "lv2-c12-r6": {
-                    "order": 14,
-                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L6)"
+                    "order": 15,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 2 (L6)"
                 },
                 "lv1-c11-r1": {
-                    "order": 15,
+                    "order": 16,
                     "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 1 (K1)"
                 },
                 "lv1-c1-r9": {
-                    "order": 16,
+                    "order": 17,
                     "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A9)"
+                },
+                "lv1-c8-r1": {
+                    "order": 18,
+                    "event": "17:00 МСК · [ZCR0] Город · Город 1 (H1)"
+                },
+                "lv2-c7-r2": {
+                    "order": 19,
+                    "event": "18:00 МСК · [ZCR0] Город · Город 2 (G2)"
                 }
             }
         },
@@ -604,54 +612,52 @@
                 "lv2-c12-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
                 "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
                 "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
                 "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
                 "lv2-c2-r10": "ally-1",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
+                "lv1-c1-r5": "ally-13",
                 "lv2-c2-r11": "ally-14",
                 "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
                 "lv3-c10-r3": "ally-2",
+                "lv3-c11-r4": "ally-2",
                 "lv3-c9-r11": "ally-1",
-                "lv3-c7-r11": "ally-1",
+                "lv3-c5-r11": "ally-1",
                 "lv3-c11-r9": "ally-3",
-                "lv3-c11-r7": "ally-3",
+                "lv3-c11-r3": "ally-2",
                 "lv3-c11-r11": "ally-4",
+                "lv3-c7-r11": "ally-5",
                 "lv2-c6-r12": "ally-5",
-                "lv3-c5-r11": "ally-5",
-                "lv2-c12-r6": "ally-10",
+                "lv3-c11-r7": "ally-8",
+                "lv2-c12-r6": "ally-8",
                 "lv1-c11-r1": "ally-11",
+                "lv1-c8-r1": "ally-11",
+                "lv2-c7-r2": "ally-11",
                 "lv1-c1-r9": "ally-13",
                 "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
                 "lv3-c6-r3": "ally-2",
+                "lv3-c11-r5": "ally-2",
                 "lv2-c2-r8": "ally-1",
                 "lv1-c11-r13": "ally-4",
-                "lv1-c1-r5": "ally-6",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2"
+                "lv1-c1-r1": "ally-6",
+                "lv2-c6-r2": "ally-11",
+                "lv1-c7-r1": "ally-11",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
+                "lv3-c9-r3": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -679,13 +685,33 @@
                     "order": 6,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 1 (K13)"
                 },
-                "lv1-c1-r1": {
+                "lv1-c1-r3": {
                     "order": 7,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv1-c1-r1": {
+                    "order": 8,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
                 },
-                "lv1-c1-r5": {
-                    "order": 8,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A5)"
+                "lv2-c6-r2": {
+                    "order": 9,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (F2)"
+                },
+                "lv1-c7-r1": {
+                    "order": 10,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 1 (G1)"
+                },
+                "lv2-c5-r2": {
+                    "order": 11,
+                    "event": "17:00 МСК · [ZCR0] Город · Город 2 (E2)"
+                },
+                "lv2-c11-r2": {
+                    "order": 12,
+                    "event": "18:00 МСК · [ZCR0] Город · Город 2 (K2)"
+                },
+                "lv2-c9-r2": {
+                    "order": 13,
+                    "event": "19:00 МСК · [ZCR0] Город · Город 2 (I2)"
                 }
             }
         },
@@ -736,64 +762,58 @@
                 "lv1-c13-r2": "ally-3",
                 "lv2-c12-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
                 "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
+                "lv1-c1-r5": "ally-13",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
                 "lv3-c10-r3": "ally-2",
+                "lv3-c11-r4": "ally-2",
                 "lv3-c9-r11": "ally-1",
-                "lv3-c7-r11": "ally-1",
+                "lv3-c5-r11": "ally-1",
                 "lv3-c11-r9": "ally-3",
-                "lv3-c11-r7": "ally-2",
+                "lv3-c11-r3": "ally-2",
                 "lv3-c11-r11": "ally-4",
+                "lv3-c7-r11": "ally-5",
                 "lv2-c6-r12": "ally-5",
-                "lv3-c5-r11": "ally-5",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
+                "lv3-c11-r7": "ally-2",
+                "lv2-c12-r6": "ally-8",
+                "lv1-c8-r1": "ally-11",
+                "lv2-c7-r2": "ally-11",
                 "lv1-c1-r9": "ally-13",
                 "lv3-c7-r3": "ally-2",
                 "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
                 "lv2-c2-r8": "ally-1",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2",
+                "lv2-c6-r2": "ally-11",
+                "lv1-c7-r1": "ally-11",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv2-c2-r10": "ally-1",
-                "lv4-c7-r10": "ally-1",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
+                "lv4-c10-r9": "ally-1",
                 "lv1-c11-r13": "ally-4",
-                "lv2-c5-r12": "ally-5",
-                "lv1-c1-r5": "ally-6",
+                "lv4-c7-r10": "ally-5",
+                "lv1-c1-r1": "ally-6",
+                "lv2-c5-r12": "ally-9",
+                "lv2-c8-r2": "ally-11",
+                "lv2-c10-r2": "ally-11",
                 "lv2-c2-r9": "ally-13",
+                "lv4-c10-r7": "ally-2",
                 "lv4-c7-r4": "ally-2",
-                "lv4-c10-r5": "ally-2",
-                "lv4-c10-r7": "ally-2"
+                "lv4-c10-r5": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -833,37 +853,45 @@
                     "order": 9,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 1 (K13)"
                 },
-                "lv1-c1-r1": {
+                "lv1-c1-r3": {
                     "order": 10,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv1-c1-r1": {
+                    "order": 11,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
                 },
-                "lv1-c1-r5": {
-                    "order": 11,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A5)"
-                },
-                "lv4-c7-r10": {
+                "lv2-c8-r2": {
                     "order": 12,
-                    "event": "17:00 МСК · [MMP] Город · Город 4 (G10)"
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (H2)"
                 },
-                "lv4-c10-r9": {
+                "lv2-c10-r2": {
                     "order": 13,
-                    "event": "17:00 МСК · [UPS] Город · Город 4 (J9)"
-                },
-                "lv2-c5-r12": {
-                    "order": 14,
-                    "event": "17:00 МСК · [END] Город · Город 2 (E12)"
-                },
-                "lv2-c2-r9": {
-                    "order": 15,
-                    "event": "17:00 МСК · [ИоН] Город · Город 2 (B9)"
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (J2)"
                 },
                 "lv4-c9-r10": {
+                    "order": 14,
+                    "event": "17:00 МСК · [MMP] Город · Город 4 (I10)"
+                },
+                "lv4-c7-r10": {
+                    "order": 15,
+                    "event": "17:00 МСК · [END] Город · Город 4 (G10)"
+                },
+                "lv2-c5-r12": {
                     "order": 16,
-                    "event": "18:00 МСК · [MMP] Город · Город 4 (I10)"
+                    "event": "17:00 МСК · [4yma] Город · Город 2 (E12)"
+                },
+                "lv2-c2-r9": {
+                    "order": 17,
+                    "event": "17:00 МСК · [ИоН] Город · Город 2 (B9)"
                 },
                 "lv4-c5-r10": {
-                    "order": 17,
-                    "event": "19:00 МСК · [MMP] Город · Город 4 (E10)"
+                    "order": 18,
+                    "event": "18:00 МСК · [MMP] Город · Город 4 (E10)"
+                },
+                "lv4-c10-r9": {
+                    "order": 19,
+                    "event": "19:00 МСК · [MMP] Город · Город 4 (J9)"
                 }
             }
         },
@@ -906,78 +934,70 @@
                 "lv1-c13-r4": "ally-10",
                 "lv2-c12-r7": "ally-3",
                 "lv2-c12-r5": "ally-3",
-                "lv2-c12-r4": "ally-3",
                 "lv1-c13-r3": "ally-3",
                 "lv1-c13-r2": "ally-3",
                 "lv2-c12-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
-                "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
+                "lv1-c1-r5": "ally-13",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
                 "lv3-c10-r3": "ally-2",
                 "lv3-c9-r11": "ally-1",
-                "lv3-c7-r11": "ally-1",
+                "lv3-c5-r11": "ally-1",
                 "lv3-c11-r9": "ally-3",
-                "lv3-c11-r7": "ally-2",
-                "lv3-c11-r11": "ally-4",
-                "lv2-c6-r12": "ally-5",
-                "lv3-c5-r11": "ally-5",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
-                "lv1-c1-r9": "ally-13",
-                "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
-                "lv3-c9-r3": "ally-2",
                 "lv3-c11-r3": "ally-2",
-                "lv4-c7-r10": "ally-1",
+                "lv3-c11-r11": "ally-4",
+                "lv3-c7-r11": "ally-5",
+                "lv2-c6-r12": "ally-5",
+                "lv3-c11-r7": "ally-2",
+                "lv2-c12-r6": "ally-8",
+                "lv2-c7-r2": "ally-11",
+                "lv1-c1-r9": "ally-13",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
-                "lv2-c5-r12": "ally-5",
+                "lv4-c10-r9": "ally-1",
+                "lv4-c7-r10": "ally-5",
+                "lv2-c5-r12": "ally-9",
+                "lv2-c8-r2": "ally-11",
+                "lv2-c10-r2": "ally-11",
                 "lv2-c2-r9": "ally-13",
+                "lv4-c10-r7": "ally-2",
                 "lv4-c7-r4": "ally-2",
                 "lv4-c10-r5": "ally-2",
-                "lv4-c10-r7": "ally-2",
-                "lv4-c10-r10": "ally-1",
+                "lv4-c10-r8": "ally-1",
                 "lv4-c8-r10": "ally-1",
-                "lv4-c10-r8": "ally-3",
+                "lv4-c10-r10": "ally-3",
+                "lv1-c11-r1": "ally-3",
                 "lv1-c11-r13": "ally-4",
                 "lv4-c6-r10": "ally-5",
                 "lv2-c8-r12": "ally-5",
                 "lv2-c2-r8": "ally-6",
-                "lv1-c1-r1": "ally-6",
+                "lv1-c1-r3": "ally-6",
+                "lv2-c12-r4": "ally-10",
+                "lv2-c12-r3": "ally-10",
+                "lv3-c9-r3": "ally-11",
+                "lv4-c10-r4": "ally-11",
+                "lv3-c8-r3": "ally-11",
+                "lv3-c6-r3": "ally-11",
                 "lv2-c2-r10": "ally-13",
-                "lv1-c1-r5": "ally-13",
+                "lv4-c9-r4": "ally-2",
                 "lv4-c6-r4": "ally-2",
-                "lv4-c8-r4": "ally-2",
-                "lv4-c9-r4": "ally-2"
+                "lv4-c8-r4": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -993,49 +1013,73 @@
                     "order": 3,
                     "event": "17:00 МСК · Город · Город 4 (I4)"
                 },
-                "lv1-c9-r13": {
+                "lv1-c11-r1": {
                     "order": 4,
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 1 (K1)"
+                },
+                "lv1-c9-r13": {
+                    "order": 5,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 1 (I13)"
                 },
                 "lv1-c11-r13": {
-                    "order": 5,
+                    "order": 6,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 1 (K13)"
                 },
                 "lv2-c8-r12": {
-                    "order": 6,
+                    "order": 7,
                     "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (H12)"
                 },
                 "lv2-c2-r8": {
-                    "order": 7,
+                    "order": 8,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 2 (B8)"
                 },
-                "lv1-c1-r1": {
-                    "order": 8,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
+                "lv1-c1-r3": {
+                    "order": 9,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv2-c12-r4": {
+                    "order": 10,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L4)"
+                },
+                "lv3-c9-r3": {
+                    "order": 11,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 3 (I3)"
                 },
                 "lv2-c2-r10": {
-                    "order": 9,
-                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 2 (B10)"
-                },
-                "lv1-c1-r5": {
-                    "order": 10,
-                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A5)"
-                },
-                "lv4-c10-r10": {
-                    "order": 11,
-                    "event": "07:56 МСК · [MMP] Раскоп · Раскоп 4 (J10)"
-                },
-                "lv4-c8-r10": {
                     "order": 12,
-                    "event": "07:56 МСК · [MMP] Раскоп · Раскоп 4 (H10)"
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 2 (B10)"
                 },
                 "lv4-c10-r8": {
                     "order": 13,
-                    "event": "07:56 МСК · [UPS] Раскоп · Раскоп 4 (J8)"
+                    "event": "07:56 МСК · [MMP] Раскоп · Раскоп 4 (J8)"
+                },
+                "lv4-c8-r10": {
+                    "order": 14,
+                    "event": "07:56 МСК · [MMP] Раскоп · Раскоп 4 (H10)"
+                },
+                "lv4-c10-r10": {
+                    "order": 15,
+                    "event": "07:56 МСК · [UPS] Раскоп · Раскоп 4 (J10)"
                 },
                 "lv4-c6-r10": {
-                    "order": 14,
+                    "order": 16,
                     "event": "07:56 МСК · [END] Раскоп · Раскоп 4 (F10)"
+                },
+                "lv4-c10-r4": {
+                    "order": 17,
+                    "event": "07:56 МСК · [ZCR0] Раскоп · Раскоп 4 (J4)"
+                },
+                "lv2-c12-r3": {
+                    "order": 18,
+                    "event": "17:00 МСК · [RuS] Город · Город 2 (L3)"
+                },
+                "lv3-c8-r3": {
+                    "order": 19,
+                    "event": "17:00 МСК · [ZCR0] Город · Город 3 (H3)"
+                },
+                "lv3-c6-r3": {
+                    "order": 20,
+                    "event": "18:00 МСК · [ZCR0] Город · Город 3 (F3)"
                 }
             }
         },
@@ -1078,87 +1122,76 @@
                 "lv1-c13-r3": "ally-3",
                 "lv1-c13-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
-                "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
                 "lv3-c10-r3": "ally-2",
                 "lv3-c11-r9": "ally-3",
-                "lv3-c11-r7": "ally-2",
                 "lv3-c11-r11": "ally-4",
-                "lv3-c5-r11": "ally-5",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
-                "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2",
-                "lv4-c7-r10": "ally-1",
+                "lv3-c7-r11": "ally-5",
+                "lv2-c12-r6": "ally-8",
+                "lv2-c7-r2": "ally-11",
+                "lv1-c1-r9": "ally-13",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
-                "lv2-c5-r12": "ally-5",
+                "lv4-c10-r9": "ally-1",
+                "lv4-c7-r10": "ally-5",
+                "lv2-c5-r12": "ally-9",
                 "lv2-c2-r9": "ally-13",
+                "lv4-c10-r7": "ally-2",
                 "lv4-c7-r4": "ally-2",
                 "lv4-c10-r5": "ally-2",
-                "lv4-c10-r7": "ally-2",
-                "lv4-c10-r10": "ally-1",
+                "lv4-c10-r8": "ally-1",
                 "lv4-c8-r10": "ally-1",
-                "lv4-c10-r8": "ally-3",
+                "lv4-c10-r10": "ally-3",
                 "lv4-c6-r10": "ally-5",
                 "lv2-c2-r8": "ally-6",
+                "lv2-c12-r4": "ally-10",
+                "lv2-c12-r3": "ally-10",
+                "lv3-c9-r3": "ally-11",
+                "lv4-c10-r4": "ally-11",
+                "lv3-c8-r3": "ally-11",
+                "lv3-c6-r3": "ally-11",
                 "lv2-c2-r10": "ally-13",
-                "lv1-c1-r5": "ally-13",
+                "lv4-c9-r4": "ally-2",
                 "lv4-c6-r4": "ally-2",
                 "lv4-c8-r4": "ally-2",
-                "lv4-c9-r4": "ally-2",
                 "lv5-c7-r9": "ally-1",
-                "lv5-c9-r9": "ally-1",
-                "lv5-c9-r7": "ally-3",
-                "lv4-c10-r6": "ally-3",
-                "lv3-c9-r11": "ally-4",
+                "lv5-c5-r9": "ally-1",
+                "lv5-c9-r9": "ally-3",
+                "lv3-c9-r11": "ally-3",
+                "lv3-c11-r4": "ally-3",
                 "lv2-c10-r12": "ally-4",
-                "lv5-c5-r9": "ally-5",
-                "lv3-c7-r11": "ally-5",
+                "lv1-c11-r13": "ally-4",
+                "lv3-c5-r11": "ally-5",
+                "lv2-c6-r12": "ally-5",
                 "lv2-c2-r2": "ally-6",
-                "lv1-c1-r1": "ally-6",
+                "lv1-c1-r3": "ally-6",
                 "lv2-c12-r12": "ally-7",
-                "lv1-c11-r13": "ally-7",
-                "lv2-c6-r12": "ally-9",
-                "lv1-c7-r13": "ally-9",
-                "lv2-c12-r4": "ally-10",
-                "lv2-c12-r2": "ally-11",
+                "lv3-c11-r5": "ally-8",
+                "lv4-c10-r6": "ally-8",
+                "lv2-c12-r2": "ally-10",
+                "lv1-c11-r1": "ally-10",
+                "lv3-c7-r3": "ally-11",
+                "lv2-c6-r2": "ally-11",
                 "lv2-c2-r4": "ally-13",
-                "lv1-c1-r3": "ally-13",
-                "lv1-c1-r9": "ally-14",
-                "lv5-c7-r5": "ally-2",
-                "lv5-c9-r5": "ally-2"
+                "lv1-c1-r7": "ally-13",
+                "lv5-c9-r5": "ally-2",
+                "lv5-c7-r5": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -1170,81 +1203,85 @@
                     "order": 2,
                     "event": "15:09 МСК · Раскоп · Раскоп 5 (I5)"
                 },
-                "lv4-c10-r6": {
-                    "order": 3,
-                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 4 (J6)"
-                },
                 "lv3-c9-r11": {
-                    "order": 4,
-                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 3 (I11)"
+                    "order": 3,
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 3 (I11)"
                 },
                 "lv2-c10-r12": {
-                    "order": 5,
+                    "order": 4,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (J12)"
                 },
-                "lv3-c7-r11": {
-                    "order": 6,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 3 (G11)"
-                },
-                "lv2-c2-r2": {
-                    "order": 7,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 2 (B2)"
-                },
-                "lv1-c1-r1": {
-                    "order": 8,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
-                },
-                "lv2-c12-r12": {
-                    "order": 9,
-                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 2 (L12)"
-                },
                 "lv1-c11-r13": {
-                    "order": 10,
-                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 1 (K13)"
+                    "order": 5,
+                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 1 (K13)"
+                },
+                "lv3-c5-r11": {
+                    "order": 6,
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 3 (E11)"
                 },
                 "lv2-c6-r12": {
-                    "order": 11,
-                    "event": "07:00 МСК · [4yma] Раскоп · Раскоп 2 (F12)"
+                    "order": 7,
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (F12)"
                 },
-                "lv1-c7-r13": {
-                    "order": 12,
-                    "event": "07:00 МСК · [4yma] Раскоп · Раскоп 1 (G13)"
-                },
-                "lv2-c12-r4": {
-                    "order": 13,
-                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L4)"
-                },
-                "lv2-c12-r2": {
-                    "order": 14,
-                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (L2)"
-                },
-                "lv2-c2-r4": {
-                    "order": 15,
-                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 2 (B4)"
+                "lv2-c2-r2": {
+                    "order": 8,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 2 (B2)"
                 },
                 "lv1-c1-r3": {
-                    "order": 16,
-                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A3)"
+                    "order": 9,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
                 },
-                "lv1-c1-r9": {
+                "lv2-c12-r12": {
+                    "order": 10,
+                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 2 (L12)"
+                },
+                "lv3-c11-r5": {
+                    "order": 11,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 3 (K5)"
+                },
+                "lv4-c10-r6": {
+                    "order": 12,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 4 (J6)"
+                },
+                "lv2-c12-r2": {
+                    "order": 13,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L2)"
+                },
+                "lv1-c11-r1": {
+                    "order": 14,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 1 (K1)"
+                },
+                "lv3-c7-r3": {
+                    "order": 15,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 3 (G3)"
+                },
+                "lv2-c6-r2": {
+                    "order": 16,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (F2)"
+                },
+                "lv2-c2-r4": {
                     "order": 17,
-                    "event": "07:00 МСК · [Thor] Раскоп · Раскоп 1 (A9)"
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 2 (B4)"
+                },
+                "lv1-c1-r7": {
+                    "order": 18,
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A7)"
                 },
                 "lv5-c7-r9": {
-                    "order": 18,
+                    "order": 19,
                     "event": "14:09 МСК · [MMP] Раскоп · Раскоп 5 (G9)"
                 },
-                "lv5-c9-r9": {
-                    "order": 19,
-                    "event": "14:09 МСК · [MMP] Раскоп · Раскоп 5 (I9)"
-                },
-                "lv5-c9-r7": {
-                    "order": 20,
-                    "event": "14:09 МСК · [UPS] Раскоп · Раскоп 5 (I7)"
-                },
                 "lv5-c5-r9": {
+                    "order": 20,
+                    "event": "14:09 МСК · [MMP] Раскоп · Раскоп 5 (E9)"
+                },
+                "lv5-c9-r9": {
                     "order": 21,
-                    "event": "14:09 МСК · [END] Раскоп · Раскоп 5 (E9)"
+                    "event": "14:09 МСК · [UPS] Раскоп · Раскоп 5 (I9)"
+                },
+                "lv3-c11-r4": {
+                    "order": 22,
+                    "event": "17:00 МСК · [UPS] Город · Город 3 (K4)"
                 }
             }
         },
@@ -1275,7 +1312,6 @@
                 "lv1-c13-r9": "ally-8",
                 "lv2-c12-r11": "ally-4",
                 "lv2-c12-r9": "ally-4",
-                "lv2-c12-r8": "ally-8",
                 "lv1-c13-r8": "ally-10",
                 "lv1-c13-r7": "ally-10",
                 "lv1-c13-r6": "ally-10",
@@ -1286,91 +1322,81 @@
                 "lv1-c13-r3": "ally-3",
                 "lv1-c13-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
-                "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c8-r11": "ally-1",
                 "lv3-c6-r11": "ally-1",
+                "lv3-c8-r11": "ally-1",
                 "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
                 "lv3-c10-r3": "ally-2",
-                "lv3-c11-r7": "ally-2",
                 "lv3-c11-r11": "ally-4",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
-                "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2",
-                "lv4-c7-r10": "ally-1",
+                "lv3-c7-r11": "ally-5",
+                "lv2-c7-r2": "ally-11",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
-                "lv2-c5-r12": "ally-5",
+                "lv4-c10-r9": "ally-1",
+                "lv4-c7-r10": "ally-5",
+                "lv2-c5-r12": "ally-9",
                 "lv2-c2-r9": "ally-13",
+                "lv4-c10-r7": "ally-2",
                 "lv4-c7-r4": "ally-2",
                 "lv4-c10-r5": "ally-2",
-                "lv4-c10-r7": "ally-2",
+                "lv4-c10-r10": "ally-3",
                 "lv4-c6-r10": "ally-5",
                 "lv2-c2-r8": "ally-6",
+                "lv2-c12-r4": "ally-10",
+                "lv2-c12-r3": "ally-10",
+                "lv3-c9-r3": "ally-11",
+                "lv4-c10-r4": "ally-11",
+                "lv3-c8-r3": "ally-11",
+                "lv3-c6-r3": "ally-11",
                 "lv2-c2-r10": "ally-13",
-                "lv1-c1-r5": "ally-13",
-                "lv4-c6-r4": "ally-2",
-                "lv4-c8-r4": "ally-2",
                 "lv4-c9-r4": "ally-2",
                 "lv5-c7-r9": "ally-1",
-                "lv5-c9-r9": "ally-1",
-                "lv5-c9-r7": "ally-3",
-                "lv4-c10-r6": "ally-3",
-                "lv3-c9-r11": "ally-4",
-                "lv5-c5-r9": "ally-5",
-                "lv3-c7-r11": "ally-5",
+                "lv5-c5-r9": "ally-1",
+                "lv5-c9-r9": "ally-3",
+                "lv3-c11-r4": "ally-3",
+                "lv2-c10-r12": "ally-4",
+                "lv3-c5-r11": "ally-5",
                 "lv2-c2-r2": "ally-6",
                 "lv2-c12-r12": "ally-7",
-                "lv1-c11-r13": "ally-7",
-                "lv2-c6-r12": "ally-9",
-                "lv1-c7-r13": "ally-9",
-                "lv2-c12-r4": "ally-10",
-                "lv2-c12-r2": "ally-11",
+                "lv3-c11-r5": "ally-8",
+                "lv4-c10-r6": "ally-8",
+                "lv2-c12-r2": "ally-10",
+                "lv3-c7-r3": "ally-11",
                 "lv2-c2-r4": "ally-13",
-                "lv1-c1-r3": "ally-13",
-                "lv1-c1-r9": "ally-14",
-                "lv5-c7-r5": "ally-2",
                 "lv5-c9-r5": "ally-2",
-                "lv6-c8-r8": "ally-1",
+                "lv5-c7-r5": "ally-2",
                 "lv6-c6-r8": "ally-1",
-                "lv4-c10-r10": "ally-3",
-                "lv3-c11-r9": "ally-3",
+                "lv6-c8-r8": "ally-1",
+                "lv4-c10-r8": "ally-3",
+                "lv5-c9-r7": "ally-3",
+                "lv3-c9-r11": "ally-4",
                 "lv4-c8-r10": "ally-4",
-                "lv2-c8-r12": "ally-4",
-                "lv3-c5-r11": "ally-5",
-                "lv1-c1-r1": "ally-6",
+                "lv2-c6-r12": "ally-5",
+                "lv1-c1-r3": "ally-6",
                 "lv2-c12-r10": "ally-7",
-                "lv6-c6-r6": "ally-2",
-                "lv6-c8-r6": "ally-2"
+                "lv3-c11-r9": "ally-7",
+                "lv3-c11-r7": "ally-8",
+                "lv2-c12-r8": "ally-8",
+                "lv3-c11-r3": "ally-10",
+                "lv2-c10-r2": "ally-10",
+                "lv2-c6-r2": "ally-11",
+                "lv1-c1-r5": "ally-13",
+                "lv1-c1-r9": "ally-13",
+                "lv6-c8-r6": "ally-2",
+                "lv6-c6-r6": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -1382,49 +1408,85 @@
                     "order": 2,
                     "event": "00:01 МСК · Раскоп · Раскоп 6 (H6)"
                 },
-                "lv4-c10-r10": {
+                "lv4-c10-r8": {
                     "order": 3,
-                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 4 (J10)"
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 4 (J8)"
                 },
-                "lv3-c11-r9": {
+                "lv5-c9-r7": {
                     "order": 4,
-                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 3 (K9)"
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 5 (I7)"
+                },
+                "lv3-c9-r11": {
+                    "order": 5,
+                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 3 (I11)"
                 },
                 "lv4-c8-r10": {
-                    "order": 5,
+                    "order": 6,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 4 (H10)"
                 },
                 "lv2-c8-r12": {
-                    "order": 6,
-                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (H12)"
-                },
-                "lv2-c10-r12": {
                     "order": 7,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (J12)"
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (H12)"
                 },
-                "lv3-c5-r11": {
+                "lv2-c6-r12": {
                     "order": 8,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 3 (E11)"
-                },
-                "lv1-c1-r7": {
-                    "order": 9,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A7)"
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (F12)"
                 },
                 "lv1-c1-r1": {
-                    "order": 10,
+                    "order": 9,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
+                },
+                "lv1-c1-r3": {
+                    "order": 10,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
                 },
                 "lv2-c12-r10": {
                     "order": 11,
                     "event": "07:00 МСК · [Defi] Раскоп · Раскоп 2 (L10)"
                 },
-                "lv6-c8-r8": {
+                "lv3-c11-r9": {
                     "order": 12,
-                    "event": "23:01 МСК · [MMP] Раскоп · Раскоп 6 (H8)"
+                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 3 (K9)"
+                },
+                "lv3-c11-r7": {
+                    "order": 13,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 3 (K7)"
+                },
+                "lv2-c12-r8": {
+                    "order": 14,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 2 (L8)"
+                },
+                "lv3-c11-r3": {
+                    "order": 15,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 3 (K3)"
+                },
+                "lv2-c10-r2": {
+                    "order": 16,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (J2)"
+                },
+                "lv2-c8-r2": {
+                    "order": 17,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (H2)"
+                },
+                "lv2-c6-r2": {
+                    "order": 18,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (F2)"
+                },
+                "lv1-c1-r5": {
+                    "order": 19,
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A5)"
+                },
+                "lv1-c1-r9": {
+                    "order": 20,
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A9)"
                 },
                 "lv6-c6-r8": {
-                    "order": 13,
+                    "order": 21,
                     "event": "23:01 МСК · [MMP] Раскоп · Раскоп 6 (F8)"
+                },
+                "lv6-c8-r8": {
+                    "order": 22,
+                    "event": "23:01 МСК · [MMP] Раскоп · Раскоп 6 (H8)"
                 }
             }
         },
@@ -1453,7 +1515,6 @@
                 "lv1-c13-r9": "ally-8",
                 "lv2-c12-r11": "ally-4",
                 "lv2-c12-r9": "ally-4",
-                "lv2-c12-r8": "ally-8",
                 "lv1-c13-r8": "ally-10",
                 "lv1-c13-r7": "ally-10",
                 "lv1-c13-r6": "ally-10",
@@ -1464,99 +1525,85 @@
                 "lv1-c13-r3": "ally-3",
                 "lv1-c13-r2": "ally-3",
                 "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
-                "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
-                "lv3-c10-r3": "ally-2",
-                "lv3-c11-r7": "ally-2",
                 "lv3-c11-r11": "ally-4",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
-                "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2",
-                "lv4-c7-r10": "ally-1",
+                "lv3-c7-r11": "ally-5",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
-                "lv2-c5-r12": "ally-5",
+                "lv4-c10-r9": "ally-1",
+                "lv4-c7-r10": "ally-5",
+                "lv2-c5-r12": "ally-9",
                 "lv2-c2-r9": "ally-13",
-                "lv4-c7-r4": "ally-2",
-                "lv4-c10-r5": "ally-2",
                 "lv4-c10-r7": "ally-2",
+                "lv4-c10-r5": "ally-2",
                 "lv4-c6-r10": "ally-5",
                 "lv2-c2-r8": "ally-6",
+                "lv2-c12-r3": "ally-10",
+                "lv4-c10-r4": "ally-11",
+                "lv3-c8-r3": "ally-11",
+                "lv3-c6-r3": "ally-11",
                 "lv2-c2-r10": "ally-13",
-                "lv1-c1-r5": "ally-13",
-                "lv4-c6-r4": "ally-2",
-                "lv4-c8-r4": "ally-2",
                 "lv4-c9-r4": "ally-2",
-                "lv5-c9-r9": "ally-1",
-                "lv5-c9-r7": "ally-3",
-                "lv4-c10-r6": "ally-3",
-                "lv3-c9-r11": "ally-4",
-                "lv5-c5-r9": "ally-5",
+                "lv5-c5-r9": "ally-1",
+                "lv5-c9-r9": "ally-3",
+                "lv3-c11-r4": "ally-3",
+                "lv3-c5-r11": "ally-5",
                 "lv2-c2-r2": "ally-6",
                 "lv2-c12-r12": "ally-7",
-                "lv1-c11-r13": "ally-7",
-                "lv2-c6-r12": "ally-9",
-                "lv1-c7-r13": "ally-9",
-                "lv2-c12-r4": "ally-10",
-                "lv2-c12-r2": "ally-11",
+                "lv3-c11-r5": "ally-8",
+                "lv4-c10-r6": "ally-8",
+                "lv2-c12-r2": "ally-10",
+                "lv3-c7-r3": "ally-11",
                 "lv2-c2-r4": "ally-13",
-                "lv1-c1-r3": "ally-13",
-                "lv1-c1-r9": "ally-14",
-                "lv5-c7-r5": "ally-2",
                 "lv5-c9-r5": "ally-2",
-                "lv6-c8-r8": "ally-1",
+                "lv5-c7-r5": "ally-2",
                 "lv6-c6-r8": "ally-1",
-                "lv4-c10-r10": "ally-3",
-                "lv3-c11-r9": "ally-3",
+                "lv6-c8-r8": "ally-1",
+                "lv4-c10-r8": "ally-3",
+                "lv5-c9-r7": "ally-3",
+                "lv3-c9-r11": "ally-4",
                 "lv4-c8-r10": "ally-4",
-                "lv3-c5-r11": "ally-5",
                 "lv2-c12-r10": "ally-7",
-                "lv6-c6-r6": "ally-2",
+                "lv3-c11-r9": "ally-7",
+                "lv3-c11-r7": "ally-8",
+                "lv2-c12-r8": "ally-8",
+                "lv3-c11-r3": "ally-10",
+                "lv2-c10-r2": "ally-10",
                 "lv6-c8-r6": "ally-2",
+                "lv6-c6-r6": "ally-2",
                 "lv5-c7-r9": "ally-1",
+                "lv5-c6-r9": "ally-1",
                 "lv5-c5-r8": "ally-1",
                 "lv5-c8-r9": "ally-1",
-                "lv5-c6-r9": "ally-1",
-                "lv2-c8-r12": "ally-4",
+                "lv4-c10-r10": "ally-3",
+                "lv2-c10-r12": "ally-4",
                 "lv3-c8-r11": "ally-4",
-                "lv3-c7-r11": "ally-5",
-                "lv3-c6-r11": "ally-5",
-                "lv1-c1-r1": "ally-6",
-                "lv1-c10-r13": "ally-7",
-                "lv2-c7-r12": "ally-9",
+                "lv2-c6-r12": "ally-5",
+                "lv1-c1-r3": "ally-6",
+                "lv3-c6-r11": "ally-9",
+                "lv2-c12-r4": "ally-10",
+                "lv4-c6-r4": "ally-11",
+                "lv4-c8-r4": "ally-11",
+                "lv5-c8-r5": "ally-11",
+                "lv1-c1-r7": "ally-13",
+                "lv1-c1-r5": "ally-13",
+                "lv1-c1-r9": "ally-14",
+                "lv5-c9-r8": "ally-2",
                 "lv5-c6-r5": "ally-2",
-                "lv5-c9-r6": "ally-2",
-                "lv5-c9-r8": "ally-2"
+                "lv5-c9-r6": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -1572,65 +1619,97 @@
                     "order": 3,
                     "event": "19:00 МСК · Город · Город 5 (I8)"
                 },
-                "lv4-c10-r8": {
+                "lv2-c8-r12": {
                     "order": 4,
-                    "event": "07:00 МСК · [MMP] Раскоп · Раскоп 4 (J8)"
+                    "event": "07:00 МСК · [MMP] Раскоп · Раскоп 2 (H12)"
                 },
                 "lv5-c7-r9": {
                     "order": 5,
                     "event": "07:00 МСК · [MMP] Раскоп · Раскоп 5 (G9)"
                 },
-                "lv2-c10-r12": {
+                "lv2-c12-r6": {
                     "order": 6,
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 2 (L6)"
+                },
+                "lv4-c10-r10": {
+                    "order": 7,
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 4 (J10)"
+                },
+                "lv1-c11-r13": {
+                    "order": 8,
+                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 1 (K13)"
+                },
+                "lv2-c10-r12": {
+                    "order": 9,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (J12)"
                 },
-                "lv2-c8-r12": {
-                    "order": 7,
-                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (H12)"
-                },
                 "lv1-c9-r13": {
-                    "order": 8,
+                    "order": 10,
                     "event": "07:00 МСК · [END] Раскоп · Раскоп 1 (I13)"
                 },
-                "lv3-c7-r11": {
-                    "order": 9,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 3 (G11)"
-                },
-                "lv1-c1-r7": {
-                    "order": 10,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A7)"
+                "lv2-c6-r12": {
+                    "order": 11,
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (F12)"
                 },
                 "lv1-c1-r1": {
-                    "order": 11,
+                    "order": 12,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
                 },
-                "lv5-c5-r8": {
-                    "order": 12,
-                    "event": "17:00 МСК · [MMP] Город · Город 5 (E8)"
+                "lv1-c1-r3": {
+                    "order": 13,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv1-c11-r1": {
+                    "order": 14,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 1 (K1)"
+                },
+                "lv2-c12-r4": {
+                    "order": 15,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L4)"
+                },
+                "lv4-c6-r4": {
+                    "order": 16,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 4 (F4)"
+                },
+                "lv4-c8-r4": {
+                    "order": 17,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 4 (H4)"
+                },
+                "lv1-c1-r7": {
+                    "order": 18,
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A7)"
+                },
+                "lv1-c1-r5": {
+                    "order": 19,
+                    "event": "07:00 МСК · [ИоН] Раскоп · Раскоп 1 (A5)"
+                },
+                "lv1-c1-r9": {
+                    "order": 20,
+                    "event": "07:00 МСК · [Thor] Раскоп · Раскоп 1 (A9)"
+                },
+                "lv5-c6-r9": {
+                    "order": 21,
+                    "event": "17:00 МСК · [MMP] Город · Город 5 (F9)"
                 },
                 "lv3-c8-r11": {
-                    "order": 13,
+                    "order": 22,
                     "event": "17:00 МСК · [Hits] Город · Город 3 (H11)"
                 },
                 "lv3-c6-r11": {
-                    "order": 14,
-                    "event": "17:00 МСК · [END] Город · Город 3 (F11)"
+                    "order": 23,
+                    "event": "17:00 МСК · [4yma] Город · Город 3 (F11)"
                 },
-                "lv1-c10-r13": {
-                    "order": 15,
-                    "event": "17:00 МСК · [Defi] Город · Город 1 (J13)"
+                "lv5-c8-r5": {
+                    "order": 24,
+                    "event": "17:00 МСК · [ZCR0] Город · Город 5 (H5)"
                 },
-                "lv2-c7-r12": {
-                    "order": 16,
-                    "event": "17:00 МСК · [4yma] Город · Город 2 (G12)"
+                "lv5-c5-r8": {
+                    "order": 25,
+                    "event": "18:00 МСК · [MMP] Город · Город 5 (E8)"
                 },
                 "lv5-c8-r9": {
-                    "order": 17,
-                    "event": "18:00 МСК · [MMP] Город · Город 5 (H9)"
-                },
-                "lv5-c6-r9": {
-                    "order": 18,
-                    "event": "19:00 МСК · [MMP] Город · Город 5 (F9)"
+                    "order": 26,
+                    "event": "19:00 МСК · [MMP] Город · Город 5 (H9)"
                 }
             }
         },
@@ -1659,7 +1738,6 @@
                 "lv1-c13-r9": "ally-8",
                 "lv2-c12-r11": "ally-4",
                 "lv2-c12-r9": "ally-4",
-                "lv2-c12-r8": "ally-8",
                 "lv1-c13-r8": "ally-10",
                 "lv1-c13-r7": "ally-10",
                 "lv1-c13-r6": "ally-10",
@@ -1669,101 +1747,87 @@
                 "lv2-c12-r5": "ally-3",
                 "lv1-c13-r3": "ally-3",
                 "lv1-c13-r2": "ally-3",
-                "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
-                "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
-                "lv3-c10-r3": "ally-2",
-                "lv3-c11-r7": "ally-2",
                 "lv3-c11-r11": "ally-4",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
-                "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2",
-                "lv4-c7-r10": "ally-1",
+                "lv3-c7-r11": "ally-5",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
-                "lv2-c5-r12": "ally-5",
+                "lv4-c10-r9": "ally-1",
+                "lv4-c7-r10": "ally-5",
+                "lv2-c5-r12": "ally-9",
                 "lv2-c2-r9": "ally-13",
-                "lv4-c7-r4": "ally-2",
-                "lv4-c10-r5": "ally-2",
-                "lv4-c10-r7": "ally-2",
                 "lv4-c6-r10": "ally-5",
                 "lv2-c2-r8": "ally-6",
+                "lv2-c12-r3": "ally-10",
+                "lv4-c10-r4": "ally-11",
+                "lv3-c8-r3": "ally-11",
+                "lv3-c6-r3": "ally-11",
                 "lv2-c2-r10": "ally-13",
-                "lv1-c1-r5": "ally-13",
-                "lv4-c6-r4": "ally-2",
-                "lv4-c8-r4": "ally-2",
                 "lv4-c9-r4": "ally-2",
-                "lv5-c9-r9": "ally-1",
-                "lv5-c9-r7": "ally-3",
-                "lv4-c10-r6": "ally-3",
-                "lv3-c9-r11": "ally-4",
-                "lv5-c5-r9": "ally-5",
+                "lv5-c5-r9": "ally-1",
+                "lv5-c9-r9": "ally-3",
+                "lv3-c11-r4": "ally-3",
+                "lv3-c5-r11": "ally-5",
                 "lv2-c2-r2": "ally-6",
                 "lv2-c12-r12": "ally-7",
-                "lv1-c11-r13": "ally-7",
-                "lv2-c6-r12": "ally-9",
-                "lv1-c7-r13": "ally-9",
-                "lv2-c12-r4": "ally-10",
-                "lv2-c12-r2": "ally-11",
+                "lv3-c11-r5": "ally-8",
+                "lv4-c10-r6": "ally-8",
                 "lv2-c2-r4": "ally-13",
-                "lv1-c1-r3": "ally-13",
-                "lv1-c1-r9": "ally-14",
-                "lv5-c7-r5": "ally-2",
                 "lv5-c9-r5": "ally-2",
-                "lv6-c8-r8": "ally-1",
+                "lv5-c7-r5": "ally-2",
                 "lv6-c6-r8": "ally-1",
-                "lv4-c10-r10": "ally-3",
-                "lv3-c11-r9": "ally-3",
+                "lv6-c8-r8": "ally-1",
+                "lv5-c9-r7": "ally-3",
+                "lv3-c9-r11": "ally-4",
                 "lv4-c8-r10": "ally-4",
                 "lv2-c12-r10": "ally-7",
-                "lv6-c6-r6": "ally-2",
+                "lv3-c11-r9": "ally-7",
+                "lv3-c11-r7": "ally-8",
+                "lv2-c12-r8": "ally-8",
+                "lv3-c11-r3": "ally-10",
                 "lv6-c8-r6": "ally-2",
+                "lv6-c6-r6": "ally-2",
+                "lv5-c7-r9": "ally-1",
+                "lv5-c6-r9": "ally-1",
                 "lv5-c5-r8": "ally-1",
                 "lv5-c8-r9": "ally-2",
-                "lv5-c6-r9": "ally-1",
+                "lv4-c10-r10": "ally-3",
                 "lv3-c8-r11": "ally-4",
-                "lv3-c7-r11": "ally-5",
-                "lv3-c6-r11": "ally-5",
-                "lv1-c10-r13": "ally-7",
-                "lv2-c7-r12": "ally-9",
+                "lv3-c6-r11": "ally-9",
+                "lv2-c12-r4": "ally-10",
+                "lv4-c6-r4": "ally-11",
+                "lv4-c8-r4": "ally-11",
+                "lv5-c8-r5": "ally-2",
+                "lv1-c1-r7": "ally-13",
+                "lv1-c1-r5": "ally-13",
+                "lv1-c1-r9": "ally-14",
+                "lv5-c9-r8": "ally-2",
                 "lv5-c6-r5": "ally-2",
                 "lv5-c9-r6": "ally-2",
-                "lv5-c9-r8": "ally-2",
-                "lv5-c7-r9": "ally-1",
-                "lv2-c8-r12": "ally-4",
-                "lv3-c5-r11": "ally-5",
-                "lv1-c1-r1": "ally-6",
-                "lv5-c8-r5": "ally-2"
+                "lv4-c10-r8": "ally-3",
+                "lv3-c11-r6": "ally-3",
+                "lv3-c10-r3": "ally-3",
+                "lv2-c10-r12": "ally-4",
+                "lv2-c6-r12": "ally-5",
+                "lv1-c1-r3": "ally-6",
+                "lv1-c11-r13": "ally-7",
+                "lv1-c10-r13": "ally-7",
+                "lv3-c9-r3": "ally-10",
+                "lv2-c12-r2": "ally-10",
+                "lv3-c7-r3": "ally-11"
             },
             "notes": {},
             "capturePlan": {
@@ -1775,37 +1839,69 @@
                     "order": 2,
                     "event": "18:00 МСК · Город · Город 5 (H9)"
                 },
-                "lv4-c10-r8": {
+                "lv2-c12-r6": {
                     "order": 3,
-                    "event": "07:00 МСК · [MMP] Раскоп · Раскоп 4 (J8)"
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 2 (L6)"
                 },
-                "lv5-c7-r9": {
+                "lv4-c10-r8": {
                     "order": 4,
-                    "event": "07:00 МСК · [MMP] Раскоп · Раскоп 5 (G9)"
-                },
-                "lv2-c10-r12": {
-                    "order": 5,
-                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (J12)"
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 4 (J8)"
                 },
                 "lv2-c8-r12": {
-                    "order": 6,
+                    "order": 5,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (H12)"
+                },
+                "lv2-c10-r12": {
+                    "order": 6,
+                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (J12)"
                 },
                 "lv1-c9-r13": {
                     "order": 7,
                     "event": "07:00 МСК · [END] Раскоп · Раскоп 1 (I13)"
                 },
-                "lv3-c5-r11": {
+                "lv2-c6-r12": {
                     "order": 8,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 3 (E11)"
-                },
-                "lv1-c1-r7": {
-                    "order": 9,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A7)"
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (F12)"
                 },
                 "lv1-c1-r1": {
-                    "order": 10,
+                    "order": 9,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
+                },
+                "lv1-c1-r3": {
+                    "order": 10,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv1-c11-r13": {
+                    "order": 11,
+                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 1 (K13)"
+                },
+                "lv3-c9-r3": {
+                    "order": 12,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 3 (I3)"
+                },
+                "lv2-c12-r2": {
+                    "order": 13,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L2)"
+                },
+                "lv2-c6-r2": {
+                    "order": 14,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (F2)"
+                },
+                "lv3-c7-r3": {
+                    "order": 15,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 3 (G3)"
+                },
+                "lv3-c11-r6": {
+                    "order": 16,
+                    "event": "17:00 МСК · [UPS] Город · Город 3 (K6)"
+                },
+                "lv1-c10-r13": {
+                    "order": 17,
+                    "event": "17:00 МСК · [Defi] Город · Город 1 (J13)"
+                },
+                "lv3-c10-r3": {
+                    "order": 18,
+                    "event": "18:00 МСК · [UPS] Город · Город 3 (J3)"
                 }
             }
         },
@@ -1834,113 +1930,100 @@
                 "lv1-c13-r9": "ally-8",
                 "lv2-c12-r11": "ally-4",
                 "lv2-c12-r9": "ally-4",
-                "lv2-c12-r8": "ally-8",
                 "lv1-c13-r8": "ally-10",
                 "lv1-c13-r7": "ally-10",
                 "lv1-c13-r6": "ally-10",
                 "lv1-c13-r5": "ally-10",
                 "lv1-c13-r4": "ally-10",
-                "lv2-c12-r7": "ally-3",
-                "lv2-c12-r5": "ally-3",
                 "lv1-c13-r3": "ally-3",
                 "lv1-c13-r2": "ally-3",
-                "lv1-c12-r1": "ally-3",
-                "lv1-c9-r1": "ally-11",
-                "lv2-c7-r2": "ally-2",
-                "lv2-c9-r2": "ally-2",
-                "lv2-c4-r2": "ally-2",
-                "lv2-c10-r2": "ally-2",
-                "lv1-c8-r1": "ally-2",
-                "lv2-c6-r2": "ally-2",
-                "lv2-c11-r2": "ally-2",
-                "lv2-c5-r2": "ally-2",
-                "lv2-c12-r3": "ally-2",
-                "lv1-c7-r1": "ally-2",
-                "lv1-c10-r1": "ally-11",
                 "lv1-c1-r8": "ally-13",
                 "lv1-c1-r6": "ally-13",
                 "lv1-c1-r13": "ally-14",
-                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r12": "ally-14",
+                "lv1-c2-r13": "ally-14",
                 "lv1-c1-r10": "ally-14",
-                "lv2-c8-r2": "ally-2",
-                "lv3-c11-r6": "ally-2",
                 "lv3-c11-r8": "ally-3",
                 "lv3-c11-r10": "ally-4",
                 "lv3-c10-r11": "ally-4",
                 "lv2-c2-r7": "ally-6",
                 "lv2-c2-r11": "ally-14",
-                "lv3-c8-r3": "ally-2",
-                "lv3-c11-r4": "ally-2",
-                "lv3-c10-r3": "ally-2",
-                "lv3-c11-r7": "ally-2",
                 "lv3-c11-r11": "ally-4",
-                "lv2-c12-r6": "ally-10",
-                "lv1-c11-r1": "ally-11",
-                "lv3-c7-r3": "ally-2",
-                "lv3-c11-r5": "ally-2",
-                "lv3-c6-r3": "ally-2",
-                "lv3-c9-r3": "ally-2",
-                "lv3-c11-r3": "ally-2",
-                "lv4-c7-r10": "ally-1",
+                "lv3-c7-r11": "ally-5",
+                "lv2-c5-r2": "ally-11",
+                "lv2-c11-r2": "ally-11",
+                "lv2-c9-r2": "ally-11",
                 "lv4-c9-r10": "ally-1",
                 "lv4-c5-r10": "ally-1",
-                "lv4-c10-r9": "ally-3",
-                "lv2-c5-r12": "ally-5",
+                "lv4-c10-r9": "ally-1",
+                "lv4-c7-r10": "ally-5",
+                "lv2-c5-r12": "ally-9",
                 "lv2-c2-r9": "ally-13",
-                "lv4-c7-r4": "ally-2",
-                "lv4-c10-r5": "ally-2",
-                "lv4-c10-r7": "ally-2",
                 "lv4-c6-r10": "ally-5",
                 "lv2-c2-r8": "ally-6",
+                "lv2-c12-r3": "ally-10",
+                "lv4-c10-r4": "ally-11",
+                "lv3-c8-r3": "ally-11",
+                "lv3-c6-r3": "ally-11",
                 "lv2-c2-r10": "ally-13",
-                "lv1-c1-r5": "ally-13",
-                "lv4-c6-r4": "ally-2",
-                "lv4-c8-r4": "ally-2",
-                "lv4-c9-r4": "ally-2",
-                "lv5-c9-r9": "ally-1",
-                "lv5-c9-r7": "ally-3",
-                "lv4-c10-r6": "ally-3",
-                "lv3-c9-r11": "ally-4",
-                "lv5-c5-r9": "ally-5",
+                "lv5-c5-r9": "ally-1",
+                "lv5-c9-r9": "ally-3",
+                "lv3-c11-r4": "ally-3",
+                "lv3-c5-r11": "ally-5",
                 "lv2-c2-r2": "ally-6",
                 "lv2-c12-r12": "ally-7",
-                "lv1-c11-r13": "ally-7",
-                "lv2-c6-r12": "ally-9",
-                "lv1-c7-r13": "ally-9",
-                "lv2-c12-r4": "ally-10",
-                "lv2-c12-r2": "ally-11",
+                "lv3-c11-r5": "ally-8",
+                "lv4-c10-r6": "ally-8",
                 "lv2-c2-r4": "ally-13",
-                "lv1-c1-r3": "ally-13",
-                "lv1-c1-r9": "ally-14",
-                "lv5-c7-r5": "ally-2",
                 "lv5-c9-r5": "ally-2",
-                "lv6-c8-r8": "ally-1",
+                "lv5-c7-r5": "ally-2",
                 "lv6-c6-r8": "ally-1",
-                "lv4-c10-r10": "ally-3",
-                "lv3-c11-r9": "ally-3",
+                "lv6-c8-r8": "ally-1",
+                "lv5-c9-r7": "ally-3",
+                "lv3-c9-r11": "ally-4",
                 "lv4-c8-r10": "ally-4",
                 "lv2-c12-r10": "ally-7",
-                "lv6-c6-r6": "ally-2",
+                "lv3-c11-r9": "ally-7",
+                "lv3-c11-r7": "ally-8",
+                "lv3-c11-r3": "ally-10",
                 "lv6-c8-r6": "ally-2",
+                "lv6-c6-r6": "ally-2",
+                "lv5-c7-r9": "ally-1",
+                "lv5-c6-r9": "ally-1",
                 "lv5-c5-r8": "ally-1",
                 "lv5-c8-r9": "ally-2",
-                "lv5-c6-r9": "ally-1",
                 "lv3-c8-r11": "ally-4",
-                "lv3-c6-r11": "ally-5",
-                "lv1-c10-r13": "ally-7",
-                "lv2-c7-r12": "ally-9",
-                "lv5-c6-r5": "ally-2",
-                "lv5-c9-r6": "ally-2",
-                "lv5-c9-r8": "ally-2",
-                "lv3-c5-r11": "ally-5",
+                "lv3-c6-r11": "ally-9",
+                "lv4-c6-r4": "ally-11",
+                "lv4-c8-r4": "ally-11",
                 "lv5-c8-r5": "ally-2",
-                "lv5-c7-r9": "ally-1",
-                "lv2-c8-r12": "ally-4",
-                "lv3-c7-r11": "ally-5",
-                "lv1-c1-r1": "ally-6",
-                "lv6-c7-r6": "ally-2",
-                "lv6-c8-r7": "ally-2"
+                "lv1-c1-r7": "ally-13",
+                "lv1-c1-r5": "ally-13",
+                "lv1-c1-r9": "ally-14",
+                "lv5-c9-r8": "ally-2",
+                "lv5-c9-r6": "ally-2",
+                "lv4-c10-r8": "ally-3",
+                "lv3-c11-r6": "ally-3",
+                "lv3-c10-r3": "ally-3",
+                "lv1-c10-r13": "ally-7",
+                "lv3-c9-r3": "ally-10",
+                "lv4-c10-r10": "ally-3",
+                "lv4-c10-r7": "ally-3",
+                "lv4-c10-r5": "ally-3",
+                "lv2-c10-r12": "ally-4",
+                "lv2-c6-r12": "ally-5",
+                "lv1-c1-r3": "ally-6",
+                "lv1-c11-r13": "ally-7",
+                "lv2-c12-r8": "ally-8",
+                "lv2-c12-r5": "ally-8",
+                "lv2-c12-r7": "ally-8",
+                "lv2-c8-r2": "ally-10",
+                "lv2-c12-r4": "ally-10",
+                "lv2-c7-r2": "ally-10",
+                "lv3-c7-r3": "ally-11",
+                "lv4-c7-r4": "ally-11",
+                "lv6-c8-r7": "ally-2",
+                "lv6-c7-r6": "ally-2"
             },
             "notes": {},
             "capturePlan": {
@@ -1952,37 +2035,93 @@
                     "order": 2,
                     "event": "18:00 МСК · Город · Город 6 (H7)"
                 },
-                "lv4-c10-r8": {
+                "lv2-c10-r2": {
                     "order": 3,
-                    "event": "07:00 МСК · [MMP] Раскоп · Раскоп 4 (J8)"
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 2 (J2)"
                 },
-                "lv5-c7-r9": {
+                "lv4-c10-r10": {
                     "order": 4,
-                    "event": "07:00 МСК · [MMP] Раскоп · Раскоп 5 (G9)"
-                },
-                "lv2-c10-r12": {
-                    "order": 5,
-                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (J12)"
+                    "event": "07:00 МСК · [UPS] Раскоп · Раскоп 4 (J10)"
                 },
                 "lv2-c8-r12": {
-                    "order": 6,
+                    "order": 5,
                     "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (H12)"
                 },
-                "lv1-c9-r13": {
+                "lv2-c10-r12": {
+                    "order": 6,
+                    "event": "07:00 МСК · [Hits] Раскоп · Раскоп 2 (J12)"
+                },
+                "lv1-c7-r13": {
                     "order": 7,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 1 (I13)"
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 1 (G13)"
                 },
-                "lv3-c7-r11": {
+                "lv2-c6-r12": {
                     "order": 8,
-                    "event": "07:00 МСК · [END] Раскоп · Раскоп 3 (G11)"
-                },
-                "lv1-c1-r7": {
-                    "order": 9,
-                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A7)"
+                    "event": "07:00 МСК · [END] Раскоп · Раскоп 2 (F12)"
                 },
                 "lv1-c1-r1": {
-                    "order": 10,
+                    "order": 9,
                     "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A1)"
+                },
+                "lv1-c1-r3": {
+                    "order": 10,
+                    "event": "07:00 МСК · [MTP] Раскоп · Раскоп 1 (A3)"
+                },
+                "lv1-c9-r13": {
+                    "order": 11,
+                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 1 (I13)"
+                },
+                "lv1-c11-r13": {
+                    "order": 12,
+                    "event": "07:00 МСК · [Defi] Раскоп · Раскоп 1 (K13)"
+                },
+                "lv2-c12-r6": {
+                    "order": 13,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 2 (L6)"
+                },
+                "lv2-c12-r8": {
+                    "order": 14,
+                    "event": "07:00 МСК · [BeAr] Раскоп · Раскоп 2 (L8)"
+                },
+                "lv2-c8-r2": {
+                    "order": 15,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (H2)"
+                },
+                "lv2-c12-r4": {
+                    "order": 16,
+                    "event": "07:00 МСК · [RuS] Раскоп · Раскоп 2 (L4)"
+                },
+                "lv2-c12-r2": {
+                    "order": 17,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 2 (L2)"
+                },
+                "lv3-c7-r3": {
+                    "order": 18,
+                    "event": "07:00 МСК · [ZCR0] Раскоп · Раскоп 3 (G3)"
+                },
+                "lv4-c10-r7": {
+                    "order": 19,
+                    "event": "17:00 МСК · [UPS] Город · Город 4 (J7)"
+                },
+                "lv2-c12-r5": {
+                    "order": 20,
+                    "event": "17:00 МСК · [BeAr] Город · Город 2 (L5)"
+                },
+                "lv2-c7-r2": {
+                    "order": 21,
+                    "event": "17:00 МСК · [RuS] Город · Город 2 (G2)"
+                },
+                "lv4-c7-r4": {
+                    "order": 22,
+                    "event": "17:00 МСК · [ZCR0] Город · Город 4 (G4)"
+                },
+                "lv4-c10-r5": {
+                    "order": 23,
+                    "event": "18:00 МСК · [UPS] Город · Город 4 (J5)"
+                },
+                "lv2-c12-r7": {
+                    "order": 24,
+                    "event": "18:00 МСК · [BeAr] Город · Город 2 (L7)"
                 }
             }
         }
