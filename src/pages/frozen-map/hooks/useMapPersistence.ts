@@ -1,10 +1,22 @@
 import {useCallback, useEffect, useRef, useState} from 'react'
 
 import {type MapPlanRepository, mapPlanRepository} from '../model/repository'
+import type {MapPlanSnapshot} from '../model/types'
 import {useMapStore} from '../model/useMapStore'
 import {validatePlanSnapshot} from '../model/validation'
 
 const POLL_INTERVAL_MS = 30_000
+
+/** Обновление с сервера без сброса выбранного в UI дня (activeDate в JSON — дефолт при открытии). */
+function mergeRemotePlanPreservingViewDay(
+    current: MapPlanSnapshot,
+    remote: MapPlanSnapshot,
+): MapPlanSnapshot {
+    if (remote.days.some((day) => day.date === current.activeDate)) {
+        return {...remote, activeDate: current.activeDate}
+    }
+    return remote
+}
 
 /**
  * Синхронизирует состояние планировщика с репозиторием:
@@ -48,9 +60,9 @@ export function useMapPersistence(
         const intervalId = window.setInterval(() => {
             if (document.hidden) return
             void repository.checkRemoteUpdate().then((updated) => {
-                if (updated) {
-                    hydrate(updated)
-                }
+                if (!updated) return
+                const current = useMapStore.getState().plan
+                hydrate(mergeRemotePlanPreservingViewDay(current, updated))
             })
         }, POLL_INTERVAL_MS)
         return () => window.clearInterval(intervalId)
