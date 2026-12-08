@@ -17,11 +17,11 @@
             "level": 6,
             "sector": "NW",
             "coords": "423:423",
-            "kind": "city",
-            "name": "Багряный Аванпост #1",
-            "production": "+120 Кристаллов/ч · Обогрев · +Зерно +18%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 120
+            "kind": "stronghold",
+            "name": "Раскопки цитадели",
+            "production": "+60 Кристаллов/ч · Добыча угля · +Зерно +18%",
+            "requiredResistance": "10 500 RES",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv6-c6-r7",
@@ -29,7 +29,7 @@
             "sector": "W",
             "coords": "423:500",
             "kind": "city",
-            "name": "Сумрачный Оплот #4",
+            "name": "Королевская цитадель",
             "production": "+120 Кристаллов/ч · Обогрев · +Скорость марша +18%",
             "requiredResistance": "Без сопротивления",
             "fireCrystalsPerHour": 120
@@ -39,11 +39,11 @@
             "level": 6,
             "sector": "SW",
             "coords": "423:577",
-            "kind": "city",
-            "name": "Ледяной Приют #6",
-            "production": "+120 Кристаллов/ч · Обогрев · +Дерево +18%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 120
+            "kind": "stronghold",
+            "name": "Раскопки цитадели",
+            "production": "+60 Кристаллов/ч · Добыча угля · +Дерево +18%",
+            "requiredResistance": "10 500 RES",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv6-c7-r6",
@@ -51,7 +51,7 @@
             "sector": "N",
             "coords": "500:423",
             "kind": "city",
-            "name": "Теневой Бастион #2",
+            "name": "Королевская цитадель",
             "production": "+120 Кристаллов/ч · Обогрев · +Сталь +18%",
             "requiredResistance": "Без сопротивления",
             "fireCrystalsPerHour": 120
@@ -62,7 +62,7 @@
             "sector": "S",
             "coords": "500:577",
             "kind": "city",
-            "name": "Северный Узел #7",
+            "name": "Королевская цитадель",
             "production": "+120 Кристаллов/ч · Обогрев · +Зерно +18%",
             "requiredResistance": "Без сопротивления",
             "fireCrystalsPerHour": 120
@@ -72,11 +72,11 @@
             "level": 6,
             "sector": "NE",
             "coords": "577:423",
-            "kind": "city",
-            "name": "Полярный Цитадель #3",
-            "production": "+120 Кристаллов/ч · Обогрев · +Нефть +18%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 120
+            "kind": "stronghold",
+            "name": "Раскопки цитадели",
+            "production": "+60 Кристаллов/ч · Добыча угля · +Нефть +18%",
+            "requiredResistance": "10 500 RES",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv6-c8-r7",
@@ -84,7 +84,7 @@
             "sector": "E",
             "coords": "577:500",
             "kind": "city",
-            "name": "Гранитный Форт #5",
+            "name": "Королевская цитадель",
             "production": "+120 Кристаллов/ч · Обогрев · +Скорость стройки +18%",
             "requiredResistance": "Без сопротивления",
             "fireCrystalsPerHour": 120
@@ -94,1253 +94,1253 @@
             "level": 6,
             "sector": "SE",
             "coords": "577:577",
-            "kind": "city",
-            "name": "Мёрзлый Рубеж #8",
-            "production": "+120 Кристаллов/ч · Обогрев · +Сталь +18%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 120
+            "kind": "stronghold",
+            "name": "Раскопки цитадели",
+            "production": "+60 Кристаллов/ч · Добыча угля · +Сталь +18%",
+            "requiredResistance": "10 500 RES",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv5-c5-r5",
             "level": 5,
             "sector": "NW",
             "coords": "346:346",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Стальной Рубеж #1",
-            "production": "+80 Кристаллов/ч · Обогрев · +Дерево +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Дерево +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c5-r6",
             "level": 5,
             "sector": "NW",
             "coords": "346:423",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Арсенал #6",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Скорость сбора +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Скорость сбора +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c5-r7",
             "level": 5,
             "sector": "W",
             "coords": "346:500",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Узел #8",
-            "production": "+80 Кристаллов/ч · Обогрев · +Зерно +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Зерно +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c5-r8",
             "level": 5,
             "sector": "SW",
             "coords": "346:577",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Застава #10",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Скорость сбора +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Скорость сбора +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c5-r9",
             "level": 5,
             "sector": "SW",
             "coords": "346:654",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Цитадель #12",
-            "production": "+80 Кристаллов/ч · Обогрев · +Скорость стройки +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Скорость стройки +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c6-r5",
             "level": 5,
             "sector": "NW",
             "coords": "423:346",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Редут #2",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Скорость сбора +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Скорость сбора +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c6-r9",
             "level": 5,
             "sector": "SW",
             "coords": "423:654",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Бункер #13",
-            "production": "+40 Кристаллов/ч · Добыча угля · +ОЗ отряда +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +ОЗ отряда +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c7-r5",
             "level": 5,
             "sector": "N",
             "coords": "500:346",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Вьюжный Бастион #3",
-            "production": "+80 Кристаллов/ч · Обогрев · +Сталь +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Сталь +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c7-r9",
             "level": 5,
             "sector": "S",
             "coords": "500:654",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Форт #14",
-            "production": "+80 Кристаллов/ч · Обогрев · +Зерно +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Зерно +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c8-r5",
             "level": 5,
             "sector": "NE",
             "coords": "577:346",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Застава #4",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Защита войск +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Защита войск +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c8-r9",
             "level": 5,
             "sector": "SE",
             "coords": "577:654",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Вьюжный Шахта #15",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Атака войск +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Атака войск +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c9-r5",
             "level": 5,
             "sector": "NE",
             "coords": "654:346",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Теневой Оплот #5",
-            "production": "+80 Кристаллов/ч · Обогрев · +Скорость марша +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Скорость марша +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c9-r6",
             "level": 5,
             "sector": "NE",
             "coords": "654:423",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Сумрачный Бункер #7",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Атака войск +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Атака войск +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c9-r7",
             "level": 5,
             "sector": "E",
             "coords": "654:500",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Ледяной Рубеж #9",
-            "production": "+80 Кристаллов/ч · Обогрев · +Сталь +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Сталь +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv5-c9-r8",
             "level": 5,
             "sector": "SE",
             "coords": "654:577",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Мёрзлый Пост #11",
-            "production": "+40 Кристаллов/ч · Добыча угля · +Атака войск +15%",
-            "requiredResistance": "10 000 RES",
-            "fireCrystalsPerHour": 40
+            "production": "+80 Кристаллов/ч · Обогрев · +Атака войск +15%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 80
         },
         {
             "id": "lv5-c9-r9",
             "level": 5,
             "sector": "SE",
             "coords": "654:654",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Багряный Узел #16",
-            "production": "+80 Кристаллов/ч · Обогрев · +Нефть +15%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 80
+            "production": "+40 Кристаллов/ч · Добыча угля · +Нефть +15%",
+            "requiredResistance": "10 000 RES",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv4-c10-r10",
             "level": 4,
             "sector": "SE",
             "coords": "731:731",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Ледяной Приют #24",
-            "production": "+55 Кристаллов/ч · Обогрев · +Скорость марша +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Скорость марша +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c10-r4",
             "level": 4,
             "sector": "NE",
             "coords": "731:269",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Багряный Форт #7",
-            "production": "+55 Кристаллов/ч · Обогрев · +Скорость стройки +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Скорость стройки +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c10-r5",
             "level": 4,
             "sector": "NE",
             "coords": "731:346",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Редут #9",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Защита войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Защита войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c10-r6",
             "level": 4,
             "sector": "E",
             "coords": "731:423",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Аванпост #11",
-            "production": "+55 Кристаллов/ч · Обогрев · +Нефть +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Нефть +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c10-r7",
             "level": 4,
             "sector": "E",
             "coords": "731:500",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Арсенал #13",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Защита войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Защита войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c10-r8",
             "level": 4,
             "sector": "E",
             "coords": "731:577",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Форт #15",
-            "production": "+55 Кристаллов/ч · Обогрев · +Зерно +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Зерно +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c10-r9",
             "level": 4,
             "sector": "SE",
             "coords": "731:654",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Застава #17",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Защита войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Защита войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c4-r10",
             "level": 4,
             "sector": "SW",
             "coords": "269:731",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Вьюжный Рубеж #18",
-            "production": "+55 Кристаллов/ч · Обогрев · +Скорость марша +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Скорость марша +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c4-r4",
             "level": 4,
             "sector": "NW",
             "coords": "269:269",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Северный Узел #1",
-            "production": "+55 Кристаллов/ч · Обогрев · +Скорость стройки +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Скорость стройки +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c4-r5",
             "level": 4,
             "sector": "NW",
             "coords": "269:346",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Теневой Бункер #8",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Атака войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Атака войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c4-r6",
             "level": 4,
             "sector": "W",
             "coords": "269:423",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Сумрачный Рубеж #10",
-            "production": "+55 Кристаллов/ч · Обогрев · +Сталь +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Сталь +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c4-r7",
             "level": 4,
             "sector": "W",
             "coords": "269:500",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Ледяной Пост #12",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Атака войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Атака войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c4-r8",
             "level": 4,
             "sector": "W",
             "coords": "269:577",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Мёрзлый Оплот #14",
-            "production": "+55 Кристаллов/ч · Обогрев · +Дерево +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Дерево +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c4-r9",
             "level": 4,
             "sector": "SW",
             "coords": "269:654",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Шахта #16",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Атака войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Атака войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c5-r10",
             "level": 4,
             "sector": "SW",
             "coords": "346:731",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Арсенал #19",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Скорость сбора +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Скорость сбора +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c5-r4",
             "level": 4,
             "sector": "NW",
             "coords": "346:269",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Мёрзлый Бункер #2",
-            "production": "+28 Кристаллов/ч · Добыча угля · +ОЗ отряда +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +ОЗ отряда +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c6-r10",
             "level": 4,
             "sector": "S",
             "coords": "423:731",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Теневой Бастион #20",
-            "production": "+55 Кристаллов/ч · Обогрев · +Дерево +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Дерево +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c6-r4",
             "level": 4,
             "sector": "N",
             "coords": "423:269",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Аванпост #3",
-            "production": "+55 Кристаллов/ч · Обогрев · +Зерно +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Зерно +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c7-r10",
             "level": 4,
             "sector": "S",
             "coords": "500:731",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Редут #21",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Защита войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Защита войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c7-r4",
             "level": 4,
             "sector": "N",
             "coords": "500:269",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Шахта #4",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Атака войск +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Атака войск +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c8-r10",
             "level": 4,
             "sector": "S",
             "coords": "577:731",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Сумрачный Оплот #22",
-            "production": "+55 Кристаллов/ч · Обогрев · +Сталь +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Сталь +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c8-r4",
             "level": 4,
             "sector": "N",
             "coords": "577:269",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Цитадель #5",
-            "production": "+55 Кристаллов/ч · Обогрев · +Нефть +12%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 55
+            "production": "+30 Кристаллов/ч · Добыча угля · +Нефть +12%",
+            "requiredResistance": "9 500 RES",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv4-c9-r10",
             "level": 4,
             "sector": "SE",
             "coords": "654:731",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Гранитный Застава #23",
-            "production": "+28 Кристаллов/ч · Добыча угля · +Скорость сбора +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +Скорость сбора +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv4-c9-r4",
             "level": 4,
             "sector": "NE",
             "coords": "654:269",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Вьюжный Пост #6",
-            "production": "+28 Кристаллов/ч · Добыча угля · +ОЗ отряда +12%",
-            "requiredResistance": "9 500 RES",
-            "fireCrystalsPerHour": 28
+            "production": "+60 Кристаллов/ч · Обогрев · +ОЗ отряда +12%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 60
         },
         {
             "id": "lv3-c10-r11",
             "level": 3,
             "sector": "SE",
             "coords": "731:808",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Пост #31",
-            "production": "+18 Кристаллов/ч · Добыча угля · +ОЗ отряда +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +ОЗ отряда +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c10-r3",
             "level": 3,
             "sector": "NE",
             "coords": "731:192",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Арсенал #8",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Скорость сбора +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Скорость сбора +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c11-r10",
             "level": 3,
             "sector": "SE",
             "coords": "808:731",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Теневой Шахта #23",
-            "production": "+18 Кристаллов/ч · Добыча угля · +ОЗ отряда +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +ОЗ отряда +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c11-r11",
             "level": 3,
             "sector": "SE",
             "coords": "808:808",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Форт #32",
-            "production": "+35 Кристаллов/ч · Обогрев · +Скорость стройки +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Скорость стройки +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c11-r3",
             "level": 3,
             "sector": "NE",
             "coords": "808:192",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Вьюжный Приют #9",
-            "production": "+35 Кристаллов/ч · Обогрев · +Дерево +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Дерево +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c11-r4",
             "level": 3,
             "sector": "NE",
             "coords": "808:269",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Теневой Шахта #11",
-            "production": "+18 Кристаллов/ч · Добыча угля · +ОЗ отряда +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +ОЗ отряда +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c11-r5",
             "level": 3,
             "sector": "NE",
             "coords": "808:346",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Сумрачный Бастион #13",
-            "production": "+35 Кристаллов/ч · Обогрев · +Скорость марша +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Скорость марша +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c11-r6",
             "level": 3,
             "sector": "E",
             "coords": "808:423",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Ледяной Бункер #15",
-            "production": "+18 Кристаллов/ч · Добыча угля · +ОЗ отряда +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +ОЗ отряда +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c11-r7",
             "level": 3,
             "sector": "E",
             "coords": "808:500",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Мёрзлый Приют #17",
-            "production": "+35 Кристаллов/ч · Обогрев · +Сталь +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Сталь +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c11-r8",
             "level": 3,
             "sector": "E",
             "coords": "808:577",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Пост #19",
-            "production": "+18 Кристаллов/ч · Добыча угля · +ОЗ отряда +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +ОЗ отряда +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c11-r9",
             "level": 3,
             "sector": "SE",
             "coords": "808:654",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Вьюжный Бастион #21",
-            "production": "+35 Кристаллов/ч · Обогрев · +Дерево +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Дерево +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c3-r10",
             "level": 3,
             "sector": "SW",
             "coords": "192:731",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Редут #22",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Защита войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Защита войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c3-r11",
             "level": 3,
             "sector": "SW",
             "coords": "192:808",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Полярный Форт #24",
-            "production": "+35 Кристаллов/ч · Обогрев · +Нефть +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Нефть +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c3-r3",
             "level": 3,
             "sector": "NW",
             "coords": "192:192",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Сумрачный Приют #1",
-            "production": "+35 Кристаллов/ч · Обогрев · +Скорость марша +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Скорость марша +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c3-r4",
             "level": 3,
             "sector": "NW",
             "coords": "192:269",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Редут #10",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Защита войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Защита войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c3-r5",
             "level": 3,
             "sector": "NW",
             "coords": "192:346",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Полярный Аванпост #12",
-            "production": "+35 Кристаллов/ч · Обогрев · +Нефть +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Нефть +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c3-r6",
             "level": 3,
             "sector": "W",
             "coords": "192:423",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Гранитный Арсенал #14",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Защита войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Защита войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c3-r7",
             "level": 3,
             "sector": "W",
             "coords": "192:500",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Северный Форт #16",
-            "production": "+35 Кристаллов/ч · Обогрев · +Зерно +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Зерно +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c3-r8",
             "level": 3,
             "sector": "W",
             "coords": "192:577",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Кристальный Застава #18",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Защита войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Защита войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c3-r9",
             "level": 3,
             "sector": "SW",
             "coords": "192:654",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Аванпост #20",
-            "production": "+35 Кристаллов/ч · Обогрев · +Скорость стройки +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Скорость стройки +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c4-r11",
             "level": 3,
             "sector": "SW",
             "coords": "269:808",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Сумрачный Пост #25",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Атака войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Атака войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c4-r3",
             "level": 3,
             "sector": "NW",
             "coords": "269:192",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Гранитный Арсенал #2",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Защита войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Защита войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c5-r11",
             "level": 3,
             "sector": "SW",
             "coords": "346:808",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Узел #26",
-            "production": "+35 Кристаллов/ч · Обогрев · +Скорость стройки +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Скорость стройки +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c5-r3",
             "level": 3,
             "sector": "NW",
             "coords": "346:192",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Ледяной Рубеж #3",
-            "production": "+35 Кристаллов/ч · Обогрев · +Дерево +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Дерево +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c6-r11",
             "level": 3,
             "sector": "S",
             "coords": "423:808",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Ледяной Бункер #27",
-            "production": "+18 Кристаллов/ч · Добыча угля · +ОЗ отряда +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +ОЗ отряда +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c6-r3",
             "level": 3,
             "sector": "N",
             "coords": "423:192",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Редут #4",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Скорость сбора +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Скорость сбора +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c7-r11",
             "level": 3,
             "sector": "S",
             "coords": "500:808",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Северный Аванпост #28",
-            "production": "+35 Кристаллов/ч · Обогрев · +Зерно +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Зерно +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c7-r3",
             "level": 3,
             "sector": "N",
             "coords": "500:192",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Мёрзлый Бастион #5",
-            "production": "+35 Кристаллов/ч · Обогрев · +Сталь +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Сталь +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c8-r11",
             "level": 3,
             "sector": "S",
             "coords": "577:808",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Мёрзлый Шахта #29",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Атака войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Атака войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c8-r3",
             "level": 3,
             "sector": "N",
             "coords": "577:192",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Кристальный Застава #6",
-            "production": "+18 Кристаллов/ч · Добыча угля · +Защита войск +9%",
-            "requiredResistance": "8 000 RES",
-            "fireCrystalsPerHour": 18
+            "production": "+40 Кристаллов/ч · Обогрев · +Защита войск +9%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 40
         },
         {
             "id": "lv3-c9-r11",
             "level": 3,
             "sector": "SE",
             "coords": "654:808",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Цитадель #30",
-            "production": "+35 Кристаллов/ч · Обогрев · +Нефть +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Нефть +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv3-c9-r3",
             "level": 3,
             "sector": "NE",
             "coords": "654:192",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Стальной Оплот #7",
-            "production": "+35 Кристаллов/ч · Обогрев · +Скорость марша +9%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 35
+            "production": "+20 Кристаллов/ч · Добыча угля · +Скорость марша +9%",
+            "requiredResistance": "8 000 RES",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv2-c10-r12",
             "level": 2,
             "sector": "SE",
             "coords": "731:885",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Теневой Бастион #38",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость марша +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость марша +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c10-r2",
             "level": 2,
             "sector": "NE",
             "coords": "731:115",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Форт #9",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость стройки +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость стройки +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c11-r12",
             "level": 2,
             "sector": "SE",
             "coords": "808:885",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Арсенал #39",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Защита войск +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Защита войск +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c11-r2",
             "level": 2,
             "sector": "NE",
             "coords": "808:115",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Бункер #10",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Атака войск +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Атака войск +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c12-r10",
             "level": 2,
             "sector": "SE",
             "coords": "885:731",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Полярный Узел #27",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость стройки +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость стройки +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c12-r11",
             "level": 2,
             "sector": "SE",
             "coords": "885:808",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Гранитный Редут #29",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c12-r12",
             "level": 2,
             "sector": "SE",
             "coords": "885:885",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Сумрачный Оплот #40",
-            "production": "+20 Кристаллов/ч · Обогрев · +Дерево +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Дерево +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c12-r2",
             "level": 2,
             "sector": "NE",
             "coords": "885:115",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Узел #11",
-            "production": "+20 Кристаллов/ч · Обогрев · +Зерно +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Зерно +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c12-r3",
             "level": 2,
             "sector": "NE",
             "coords": "885:192",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Застава #13",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c12-r4",
             "level": 2,
             "sector": "NE",
             "coords": "885:269",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Полярный Цитадель #15",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость стройки +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость стройки +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c12-r5",
             "level": 2,
             "sector": "E",
             "coords": "885:346",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Гранитный Редут #17",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c12-r6",
             "level": 2,
             "sector": "E",
             "coords": "885:423",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Северный Узел #19",
-            "production": "+20 Кристаллов/ч · Обогрев · +Нефть +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Нефть +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c12-r7",
             "level": 2,
             "sector": "E",
             "coords": "885:500",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Кристальный Арсенал #21",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c12-r8",
             "level": 2,
             "sector": "E",
             "coords": "885:577",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Цитадель #23",
-            "production": "+20 Кристаллов/ч · Обогрев · +Зерно +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Зерно +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c12-r9",
             "level": 2,
             "sector": "E",
             "coords": "885:654",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Застава #25",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c2-r10",
             "level": 2,
             "sector": "SW",
             "coords": "115:731",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Теневой Приют #26",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость марша +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость марша +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c2-r11",
             "level": 2,
             "sector": "SW",
             "coords": "115:808",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Сумрачный Бункер #28",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c2-r12",
             "level": 2,
             "sector": "SW",
             "coords": "115:885",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Ледяной Бастион #30",
-            "production": "+20 Кристаллов/ч · Обогрев · +Сталь +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Сталь +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c2-r2",
             "level": 2,
             "sector": "NW",
             "coords": "115:115",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Багряный Форт #1",
-            "production": "+20 Кристаллов/ч · Обогрев · +Нефть +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Нефть +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c2-r3",
             "level": 2,
             "sector": "NW",
             "coords": "115:192",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Вьюжный Шахта #12",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c2-r4",
             "level": 2,
             "sector": "NW",
             "coords": "115:269",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Теневой Бастион #14",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость марша +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость марша +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c2-r5",
             "level": 2,
             "sector": "W",
             "coords": "115:346",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Сумрачный Бункер #16",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c2-r6",
             "level": 2,
             "sector": "W",
             "coords": "115:423",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Ледяной Приют #18",
-            "production": "+20 Кристаллов/ч · Обогрев · +Сталь +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Сталь +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c2-r7",
             "level": 2,
             "sector": "W",
             "coords": "115:500",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Мёрзлый Пост #20",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c2-r8",
             "level": 2,
             "sector": "W",
             "coords": "115:577",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Стальной Бастион #22",
-            "production": "+20 Кристаллов/ч · Обогрев · +Дерево +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Дерево +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c2-r9",
             "level": 2,
             "sector": "W",
             "coords": "115:654",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Вьюжный Шахта #24",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c3-r12",
             "level": 2,
             "sector": "SW",
             "coords": "192:885",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Застава #31",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Защита войск +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Защита войск +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c3-r2",
             "level": 2,
             "sector": "NW",
             "coords": "192:115",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Теневой Пост #2",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Атака войск +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Атака войск +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c4-r12",
             "level": 2,
             "sector": "SW",
             "coords": "269:885",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Мёрзлый Оплот #32",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость марша +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость марша +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c4-r2",
             "level": 2,
             "sector": "NW",
             "coords": "269:115",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Полярный Узел #3",
-            "production": "+20 Кристаллов/ч · Обогрев · +Скорость стройки +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Скорость стройки +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c5-r12",
             "level": 2,
             "sector": "S",
             "coords": "346:885",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Кристальный Арсенал #33",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c5-r2",
             "level": 2,
             "sector": "N",
             "coords": "346:115",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Сумрачный Бункер #4",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c6-r12",
             "level": 2,
             "sector": "S",
             "coords": "423:885",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Стальной Приют #34",
-            "production": "+20 Кристаллов/ч · Обогрев · +Дерево +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Дерево +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c6-r2",
             "level": 2,
             "sector": "N",
             "coords": "423:115",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Аванпост #5",
-            "production": "+20 Кристаллов/ч · Обогрев · +Зерно +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Зерно +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c7-r12",
             "level": 2,
             "sector": "S",
             "coords": "500:885",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Редут #35",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Защита войск +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Защита войск +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c7-r2",
             "level": 2,
             "sector": "N",
             "coords": "500:115",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Ледяной Шахта #6",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Атака войск +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Атака войск +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c8-r12",
             "level": 2,
             "sector": "S",
             "coords": "577:885",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Вьюжный Рубеж #36",
-            "production": "+20 Кристаллов/ч · Обогрев · +Сталь +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Сталь +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c8-r2",
             "level": 2,
             "sector": "N",
             "coords": "577:115",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Северный Цитадель #7",
-            "production": "+20 Кристаллов/ч · Обогрев · +Нефть +6%",
-            "requiredResistance": "Без сопротивления",
-            "fireCrystalsPerHour": 20
+            "production": "+15 Кристаллов/ч · Добыча угля · +Нефть +6%",
+            "requiredResistance": "6 000 RES",
+            "fireCrystalsPerHour": 15
         },
         {
             "id": "lv2-c9-r12",
             "level": 2,
             "sector": "S",
             "coords": "654:885",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Застава #37",
-            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость сбора +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +Скорость сбора +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv2-c9-r2",
             "level": 2,
             "sector": "N",
             "coords": "654:115",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Мёрзлый Пост #8",
-            "production": "+10 Кристаллов/ч · Добыча угля · +ОЗ отряда +6%",
-            "requiredResistance": "6 000 RES",
-            "fireCrystalsPerHour": 10
+            "production": "+30 Кристаллов/ч · Обогрев · +ОЗ отряда +6%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 30
         },
         {
             "id": "lv1-c1-r1",
             "level": 1,
             "sector": "NW",
             "coords": "38:38",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Стальной Оплот #1",
-            "production": "+10 Кристаллов/ч · Обогрев · +Сталь +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Сталь +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1348,21 +1348,21 @@
             "level": 1,
             "sector": "SW",
             "coords": "38:731",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Редут #30",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c1-r11",
             "level": 1,
             "sector": "SW",
             "coords": "38:808",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Цитадель #32",
-            "production": "+10 Кристаллов/ч · Обогрев · +Нефть +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Нефть +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1370,21 +1370,21 @@
             "level": 1,
             "sector": "SW",
             "coords": "38:885",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Арсенал #34",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c1-r13",
             "level": 1,
             "sector": "SW",
             "coords": "38:962",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Узел #36",
-            "production": "+10 Кристаллов/ч · Обогрев · +Зерно +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Зерно +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1392,21 +1392,21 @@
             "level": 1,
             "sector": "NW",
             "coords": "38:115",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Застава #14",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c1-r3",
             "level": 1,
             "sector": "NW",
             "coords": "38:192",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Багряный Цитадель #16",
-            "production": "+10 Кристаллов/ч · Обогрев · +Скорость стройки +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость стройки +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1414,21 +1414,21 @@
             "level": 1,
             "sector": "NW",
             "coords": "38:269",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Редут #18",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c1-r5",
             "level": 1,
             "sector": "W",
             "coords": "38:346",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Узел #20",
-            "production": "+10 Кристаллов/ч · Обогрев · +Нефть +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Нефть +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1436,21 +1436,21 @@
             "level": 1,
             "sector": "W",
             "coords": "38:423",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Арсенал #22",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c1-r7",
             "level": 1,
             "sector": "W",
             "coords": "38:500",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Кристальный Цитадель #24",
-            "production": "+10 Кристаллов/ч · Обогрев · +Зерно +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Зерно +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1458,21 +1458,21 @@
             "level": 1,
             "sector": "W",
             "coords": "38:577",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Застава #26",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c1-r9",
             "level": 1,
             "sector": "W",
             "coords": "38:654",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Багряный Узел #28",
-            "production": "+10 Кристаллов/ч · Обогрев · +Скорость стройки +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость стройки +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1480,32 +1480,32 @@
             "level": 1,
             "sector": "NE",
             "coords": "731:38",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Северный Арсенал #10",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c10-r13",
             "level": 1,
             "sector": "SE",
             "coords": "731:962",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Ледяной Пост #45",
-            "production": "+5 Кристаллов/ч · Добыча угля · +ОЗ отряда +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +ОЗ отряда +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c11-r1",
             "level": 1,
             "sector": "NE",
             "coords": "808:38",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Мёрзлый Приют #11",
-            "production": "+10 Кристаллов/ч · Обогрев · +Дерево +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Дерево +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1513,10 +1513,10 @@
             "level": 1,
             "sector": "SE",
             "coords": "808:962",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Северный Аванпост #46",
-            "production": "+10 Кристаллов/ч · Обогрев · +Скорость стройки +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость стройки +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1524,22 +1524,22 @@
             "level": 1,
             "sector": "NE",
             "coords": "885:38",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Кристальный Редут #12",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Защита войск +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Защита войск +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c12-r13",
             "level": 1,
             "sector": "SE",
             "coords": "885:962",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Мёрзлый Бункер #47",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Атака войск +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Атака войск +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c13-r1",
@@ -1689,32 +1689,32 @@
             "level": 1,
             "sector": "NW",
             "coords": "115:38",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Снежный Застава #2",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c2-r13",
             "level": 1,
             "sector": "SW",
             "coords": "115:962",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Стальной Шахта #37",
-            "production": "+5 Кристаллов/ч · Добыча угля · +ОЗ отряда +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +ОЗ отряда +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c3-r1",
             "level": 1,
             "sector": "NW",
             "coords": "192:38",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Вьюжный Приют #3",
-            "production": "+10 Кристаллов/ч · Обогрев · +Скорость марша +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость марша +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1722,10 +1722,10 @@
             "level": 1,
             "sector": "SW",
             "coords": "192:962",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Снежный Аванпост #38",
-            "production": "+10 Кристаллов/ч · Обогрев · +Нефть +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Нефть +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1733,32 +1733,32 @@
             "level": 1,
             "sector": "NW",
             "coords": "269:38",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Багряный Арсенал #4",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Защита войск +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Защита войск +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c4-r13",
             "level": 1,
             "sector": "SW",
             "coords": "269:962",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Вьюжный Пост #39",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Атака войск +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Атака войск +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c5-r1",
             "level": 1,
             "sector": "N",
             "coords": "346:38",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Теневой Рубеж #5",
-            "production": "+10 Кристаллов/ч · Обогрев · +Дерево +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Дерево +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1766,10 +1766,10 @@
             "level": 1,
             "sector": "S",
             "coords": "346:962",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Багряный Цитадель #40",
-            "production": "+10 Кристаллов/ч · Обогрев · +Скорость стройки +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость стройки +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1777,32 +1777,32 @@
             "level": 1,
             "sector": "N",
             "coords": "423:38",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Полярный Редут #6",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Скорость сбора +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Скорость сбора +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c6-r13",
             "level": 1,
             "sector": "S",
             "coords": "423:962",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Теневой Бункер #41",
-            "production": "+5 Кристаллов/ч · Добыча угля · +ОЗ отряда +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +ОЗ отряда +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c7-r1",
             "level": 1,
             "sector": "N",
             "coords": "500:38",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Сумрачный Бастион #7",
-            "production": "+10 Кристаллов/ч · Обогрев · +Сталь +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Сталь +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1810,10 +1810,10 @@
             "level": 1,
             "sector": "S",
             "coords": "500:962",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Полярный Форт #42",
-            "production": "+10 Кристаллов/ч · Обогрев · +Зерно +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Зерно +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1821,32 +1821,32 @@
             "level": 1,
             "sector": "N",
             "coords": "577:38",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Гранитный Застава #8",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Защита войск +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Защита войск +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c8-r13",
             "level": 1,
             "sector": "S",
             "coords": "577:962",
-            "kind": "stronghold",
+            "kind": "city",
             "name": "Сумрачный Шахта #43",
-            "production": "+5 Кристаллов/ч · Добыча угля · +Атака войск +3%",
-            "requiredResistance": "4 000 RES",
-            "fireCrystalsPerHour": 5
+            "production": "+20 Кристаллов/ч · Обогрев · +Атака войск +3%",
+            "requiredResistance": "Без сопротивления",
+            "fireCrystalsPerHour": 20
         },
         {
             "id": "lv1-c9-r1",
             "level": 1,
             "sector": "N",
             "coords": "654:38",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Ледяной Оплот #9",
-            "production": "+10 Кристаллов/ч · Обогрев · +Скорость марша +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Скорость марша +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         },
         {
@@ -1854,10 +1854,10 @@
             "level": 1,
             "sector": "S",
             "coords": "654:962",
-            "kind": "city",
+            "kind": "stronghold",
             "name": "Гранитный Узел #44",
-            "production": "+10 Кристаллов/ч · Обогрев · +Нефть +3%",
-            "requiredResistance": "Без сопротивления",
+            "production": "+10 Кристаллов/ч · Добыча угля · +Нефть +3%",
+            "requiredResistance": "4 000 RES",
             "fireCrystalsPerHour": 10
         }
     ]
