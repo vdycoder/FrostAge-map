@@ -1,9 +1,9 @@
 {
   "version": 3,
-  "title": "Сервер #43 — GOP · Lv.6 G6+H6 · F/G вниз · max приток (v-15)",
+  "title": "Сервер #43 — GOP · Lv.6 G6+H6 · upper-right-ne · max приток (v-26)",
   "eraName": "Frozen Era (Snow Realm)",
-  "updatedAt": "2026-12-08T14:38:15.711Z",
-  "activeDate": "2026-12-12",
+  "updatedAt": "2026-12-08T20:59:44.359Z",
+  "activeDate": "2026-12-16",
   "days": [
     {
       "date": "2026-12-06",
@@ -68,16 +68,16 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv2-c4-r2": "ally-2",
-        "lv2-c7-r2": "ally-2",
-        "lv2-c9-r2": "ally-2",
-        "lv2-c12-r3": "ally-2",
-        "lv2-c11-r2": "ally-2",
-        "lv1-c7-r1": "ally-2",
-        "lv2-c5-r2": "ally-2",
-        "lv1-c8-r1": "ally-2",
         "lv2-c6-r2": "ally-2",
-        "lv2-c10-r2": "ally-2"
+        "lv2-c10-r2": "ally-2",
+        "lv2-c5-r2": "ally-2",
+        "lv2-c12-r3": "ally-2",
+        "lv2-c4-r2": "ally-2",
+        "lv2-c11-r2": "ally-2",
+        "lv2-c7-r2": "ally-2",
+        "lv1-c7-r1": "ally-2",
+        "lv1-c8-r1": "ally-2",
+        "lv2-c9-r2": "ally-2"
       },
       "notes": {
         "lv1-c7-r1": "GOP · стартовая клетка (снимок карты)",
@@ -156,16 +156,16 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv2-c4-r2": "ally-2",
-        "lv2-c7-r2": "ally-2",
-        "lv2-c8-r2": "ally-2",
-        "lv2-c9-r2": "ally-2",
-        "lv2-c12-r3": "ally-2",
-        "lv2-c11-r2": "ally-2",
-        "lv2-c5-r2": "ally-2",
-        "lv1-c8-r1": "ally-2",
         "lv2-c6-r2": "ally-2",
-        "lv2-c10-r2": "ally-2"
+        "lv2-c10-r2": "ally-2",
+        "lv2-c5-r2": "ally-2",
+        "lv2-c12-r3": "ally-2",
+        "lv2-c9-r2": "ally-2",
+        "lv2-c4-r2": "ally-2",
+        "lv2-c11-r2": "ally-2",
+        "lv2-c7-r2": "ally-2",
+        "lv1-c8-r1": "ally-2",
+        "lv2-c8-r2": "ally-2"
       },
       "notes": {},
       "capturePlan": {
@@ -238,32 +238,32 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv2-c7-r2": "ally-2",
-        "lv2-c9-r2": "ally-2",
-        "lv2-c12-r3": "ally-2",
-        "lv2-c11-r2": "ally-2",
-        "lv3-c5-r3": "ally-2",
-        "lv2-c5-r2": "ally-2",
-        "lv1-c8-r1": "ally-2",
         "lv2-c6-r2": "ally-2",
+        "lv2-c5-r2": "ally-2",
+        "lv2-c12-r3": "ally-2",
+        "lv2-c4-r2": "ally-2",
+        "lv2-c11-r2": "ally-2",
+        "lv2-c7-r2": "ally-2",
         "lv3-c7-r3": "ally-2",
-        "lv2-c10-r2": "ally-2"
+        "lv3-c5-r3": "ally-2",
+        "lv1-c8-r1": "ally-2",
+        "lv2-c9-r2": "ally-2"
       },
       "notes": {},
       "capturePlan": {
         "lv3-c5-r3": {
           "order": 1,
-          "event": "22:40 МСК · захват раскопа · Раскоп 3 (E3)"
+          "event": "22:41 МСК · захват раскопа · Раскоп 3 (E3) · Раскоп 3 (E3)"
         },
         "lv3-c7-r3": {
           "order": 2,
-          "event": "23:40 МСК · захват раскопа · Раскоп 3 (G3)"
+          "event": "23:41 МСК · захват раскопа · Раскоп 3 (G3) · Раскоп 3 (G3)"
         }
       }
     },
     {
       "date": "2026-12-09",
-      "label": "09.12 · GOP · 3 шаг(ов)",
+      "label": "09.12 · GOP · 5 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -324,36 +324,44 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv3-c6-r3": "ally-2",
-        "lv3-c8-r3": "ally-2",
-        "lv2-c12-r3": "ally-2",
-        "lv2-c11-r2": "ally-2",
-        "lv3-c5-r3": "ally-2",
+        "lv3-c11-r5": "ally-2",
+        "lv3-c11-r6": "ally-2",
         "lv2-c5-r2": "ally-2",
-        "lv3-c4-r3": "ally-2",
-        "lv2-c6-r2": "ally-2",
+        "lv3-c11-r4": "ally-2",
+        "lv2-c7-r2": "ally-2",
         "lv3-c7-r3": "ally-2",
-        "lv2-c10-r2": "ally-2"
+        "lv3-c9-r3": "ally-2",
+        "lv3-c10-r3": "ally-2",
+        "lv3-c5-r3": "ally-2",
+        "lv2-c9-r2": "ally-2"
       },
       "notes": {},
       "capturePlan": {
-        "lv3-c4-r3": {
+        "lv3-c9-r3": {
           "order": 1,
-          "event": "17:00 МСК · захват города · Город 3 (D3)"
+          "event": "07:00 МСК · захват раскопа · Раскоп 3 (I3) · Раскоп 3 (I3)"
         },
-        "lv3-c6-r3": {
+        "lv3-c11-r4": {
           "order": 2,
-          "event": "18:00 МСК · захват города · Город 3 (F3)"
+          "event": "17:00 МСК · захват города · Город 3 (K4) · Город 3 (K4)"
         },
-        "lv3-c8-r3": {
+        "lv3-c11-r5": {
           "order": 3,
-          "event": "19:00 МСК · захват города · Город 3 (H3)"
+          "event": "18:00 МСК · захват раскопа · Раскоп 3 (K5) · Раскоп 3 (K5)"
+        },
+        "lv3-c11-r6": {
+          "order": 4,
+          "event": "19:00 МСК · захват города · Город 3 (K6) · Город 3 (K6)"
+        },
+        "lv3-c10-r3": {
+          "order": 5,
+          "event": "20:00 МСК · захват города · Город 3 (J3) · Город 3 (J3)"
         }
       }
     },
     {
       "date": "2026-12-10",
-      "label": "10.12 · GOP · без захватов",
+      "label": "10.12 · GOP · 4 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -414,19 +422,39 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv3-c6-r3": "ally-2",
-        "lv3-c8-r3": "ally-2",
-        "lv2-c12-r3": "ally-2",
-        "lv2-c11-r2": "ally-2",
-        "lv3-c5-r3": "ally-2",
+        "lv3-c11-r6": "ally-2",
         "lv2-c5-r2": "ally-2",
-        "lv3-c4-r3": "ally-2",
-        "lv2-c6-r2": "ally-2",
+        "lv3-c8-r3": "ally-2",
+        "lv3-c11-r7": "ally-2",
+        "lv3-c11-r4": "ally-2",
         "lv3-c7-r3": "ally-2",
-        "lv2-c10-r2": "ally-2"
+        "lv3-c9-r3": "ally-2",
+        "lv3-c10-r3": "ally-2",
+        "lv3-c6-r3": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
-      "notes": {},
-      "capturePlan": {}
+      "notes": {
+        "lv3-c5-r3": "10.12 · сброс раскопа · Ледяной Рубеж #3 (E3) — ради удержания Сумрачный Бастион #13 (K5)",
+        "lv3-c11-r5": "GOP · раскоп ур.3 · Сумрачный Бастион #13 (K5)"
+      },
+      "capturePlan": {
+        "lv3-c11-r7": {
+          "order": 1,
+          "event": "07:00 МСК · захват раскопа · Раскоп 3 (K7)"
+        },
+        "lv3-c9-r3": {
+          "order": 2,
+          "event": "08:00 МСК · захват раскопа · Раскоп 3 (I3) · Раскоп 3 (I3)"
+        },
+        "lv3-c8-r3": {
+          "order": 3,
+          "event": "17:00 МСК · захват города · Город 3 (H3) · Город 3 (H3)"
+        },
+        "lv3-c6-r3": {
+          "order": 4,
+          "event": "18:00 МСК · захват города · Город 3 (F3) · Город 3 (F3)"
+        }
+      }
     },
     {
       "date": "2026-12-11",
@@ -491,26 +519,26 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv3-c6-r3": "ally-2",
-        "lv3-c8-r3": "ally-2",
-        "lv2-c12-r3": "ally-2",
-        "lv4-c6-r4": "ally-2",
-        "lv2-c11-r2": "ally-2",
-        "lv3-c5-r3": "ally-2",
+        "lv3-c11-r6": "ally-2",
         "lv2-c5-r2": "ally-2",
-        "lv3-c4-r3": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv3-c7-r3": "ally-2"
+        "lv3-c8-r3": "ally-2",
+        "lv4-c10-r4": "ally-2",
+        "lv3-c11-r4": "ally-2",
+        "lv4-c10-r6": "ally-2",
+        "lv3-c7-r3": "ally-2",
+        "lv3-c10-r3": "ally-2",
+        "lv3-c6-r3": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
       "capturePlan": {
-        "lv4-c4-r4": {
+        "lv4-c10-r4": {
           "order": 1,
-          "event": "21:20 МСК · захват раскопа · Раскоп 4 (D4)"
+          "event": "21:20 МСК · захват раскопа · Раскоп 4 (J4) · Раскоп 4 (J4)"
         },
-        "lv4-c6-r4": {
+        "lv4-c10-r6": {
           "order": 2,
-          "event": "22:20 МСК · захват раскопа · Раскоп 4 (F4)"
+          "event": "22:20 МСК · захват раскопа · Раскоп 4 (J6) · Раскоп 4 (J6)"
         }
       }
     },
@@ -577,44 +605,45 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv3-c6-r3": "ally-2",
+        "lv3-c11-r6": "ally-2",
         "lv3-c8-r3": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
-        "lv4-c6-r4": "ally-2",
-        "lv3-c4-r3": "ally-2",
+        "lv4-c10-r4": "ally-2",
+        "lv5-c7-r5": "ally-2",
+        "lv4-c10-r6": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv4-c10-r5": "ally-2",
         "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv3-c6-r3": "ally-2",
+        "lv4-c10-r7": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
       "capturePlan": {
-        "lv4-c4-r5": {
-          "order": 1,
-          "event": "17:00 МСК · захват города · Город 4 (D5)"
-        },
-        "lv4-c5-r4": {
-          "order": 2,
-          "event": "18:00 МСК · захват города · Город 4 (E4)"
-        },
         "lv4-c7-r4": {
-          "order": 3,
-          "event": "19:00 МСК · захват города · Город 4 (G4)"
+          "order": 1,
+          "event": "17:00 МСК · захват города · Город 4 (G4) · Город 4 (G4)"
         },
-        "lv5-c5-r5": {
-          "order": 4,
-          "event": "01:15 МСК · захват раскопа · Раскоп 5 (E5)"
+        "lv4-c10-r5": {
+          "order": 2,
+          "event": "18:00 МСК · захват города · Город 4 (J5) · Город 4 (J5)"
+        },
+        "lv4-c10-r7": {
+          "order": 3,
+          "event": "19:00 МСК · захват города · Город 4 (J7) · Город 4 (J7)"
         },
         "lv5-c7-r5": {
+          "order": 4,
+          "event": "01:15 МСК · захват раскопа · Раскоп 5 (G5) · Раскоп 5 (G5)"
+        },
+        "lv5-c9-r5": {
           "order": 5,
-          "event": "02:15 МСК · захват раскопа · Раскоп 5 (G5)"
+          "event": "02:15 МСК · захват раскопа · Раскоп 5 (I5) · Раскоп 5 (I5)"
         }
       }
     },
     {
       "date": "2026-12-13",
-      "label": "13.12 · GOP · без захватов",
+      "label": "13.12 · GOP · 3 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -675,19 +704,33 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv3-c6-r3": "ally-2",
-        "lv3-c8-r3": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
+        "lv3-c11-r6": "ally-2",
+        "lv5-c9-r7": "ally-2",
         "lv4-c6-r4": "ally-2",
-        "lv3-c4-r3": "ally-2",
+        "lv5-c7-r5": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv4-c10-r5": "ally-2",
+        "lv4-c9-r4": "ally-2",
         "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv3-c6-r3": "ally-2",
+        "lv4-c10-r7": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
-      "capturePlan": {}
+      "capturePlan": {
+        "lv5-c9-r7": {
+          "order": 1,
+          "event": "07:00 МСК · захват раскопа · Раскоп 5 (I7)"
+        },
+        "lv4-c6-r4": {
+          "order": 2,
+          "event": "09:00 МСК · захват раскопа · Раскоп 4 (F4)"
+        },
+        "lv4-c9-r4": {
+          "order": 3,
+          "event": "17:00 МСК · захват города · Город 4 (I4)"
+        }
+      }
     },
     {
       "date": "2026-12-14",
@@ -752,16 +795,17 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv3-c6-r3": "ally-2",
-        "lv3-c8-r3": "ally-2",
+        "lv3-c11-r6": "ally-2",
         "lv6-c8-r6": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
-        "lv3-c4-r3": "ally-2",
+        "lv5-c9-r7": "ally-2",
+        "lv5-c7-r5": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv4-c10-r5": "ally-2",
+        "lv4-c9-r4": "ally-2",
         "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv3-c6-r3": "ally-2",
+        "lv4-c10-r7": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
       "capturePlan": {
@@ -773,7 +817,7 @@
     },
     {
       "date": "2026-12-15",
-      "label": "15.12 · GOP · без захватов",
+      "label": "15.12 · GOP · 2 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -834,113 +878,132 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
+        "lv3-c11-r6": "ally-2",
+        "lv4-c8-r4": "ally-2",
+        "lv6-c8-r6": "ally-2",
         "lv5-c7-r5": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv4-c10-r5": "ally-2",
+        "lv4-c9-r4": "ally-2",
+        "lv4-c7-r4": "ally-2",
         "lv3-c6-r3": "ally-2",
-        "lv3-c8-r3": "ally-2",
-        "lv6-c8-r6": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
-        "lv3-c4-r3": "ally-2",
-        "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
-      },
-      "notes": {},
-      "capturePlan": {}
-    },
-    {
-      "date": "2026-12-16",
-      "label": "16.12 · GOP · 3 шаг(ов)",
-      "assignments": {
-        "lv1-c1-r2": "ally-6",
-        "lv1-c2-r1": "ally-6",
-        "lv2-c2-r2": "ally-6",
-        "lv2-c3-r2": "ally-6",
-        "lv1-c1-r4": "ally-6",
-        "lv1-c1-r5": "ally-6",
-        "lv1-c1-r7": "ally-13",
-        "lv2-c2-r3": "ally-6",
-        "lv2-c2-r4": "ally-6",
-        "lv2-c2-r5": "ally-6",
-        "lv2-c2-r6": "ally-6",
-        "lv2-c2-r7": "ally-1",
-        "lv2-c2-r8": "ally-1",
-        "lv1-c1-r11": "ally-14",
-        "lv2-c2-r12": "ally-14",
-        "lv2-c2-r11": "ally-1",
-        "lv2-c2-r10": "ally-1",
-        "lv2-c2-r9": "ally-1",
-        "lv2-c3-r12": "ally-1",
-        "lv2-c4-r12": "ally-1",
-        "lv2-c5-r12": "ally-1",
-        "lv1-c5-r13": "ally-9",
-        "lv2-c6-r12": "ally-1",
-        "lv1-c6-r13": "ally-5",
-        "lv1-c7-r13": "ally-5",
-        "lv2-c7-r12": "ally-1",
-        "lv2-c8-r12": "ally-5",
-        "lv1-c8-r13": "ally-5",
-        "lv2-c9-r12": "ally-5",
-        "lv1-c9-r13": "ally-5",
-        "lv2-c10-r12": "ally-5",
-        "lv1-c10-r13": "ally-4",
-        "lv1-c11-r13": "ally-4",
-        "lv1-c12-r13": "ally-4",
-        "lv1-c13-r13": "ally-4",
-        "lv2-c12-r12": "ally-4",
-        "lv2-c11-r12": "ally-5",
-        "lv1-c13-r12": "ally-7",
-        "lv1-c13-r11": "ally-7",
-        "lv1-c13-r10": "ally-8",
-        "lv1-c13-r9": "ally-8",
-        "lv2-c12-r11": "ally-4",
-        "lv2-c12-r10": "ally-4",
-        "lv2-c12-r9": "ally-4",
-        "lv2-c12-r8": "ally-8",
-        "lv1-c13-r8": "ally-10",
-        "lv1-c13-r7": "ally-10",
-        "lv1-c13-r6": "ally-10",
-        "lv1-c13-r5": "ally-10",
-        "lv1-c13-r4": "ally-10",
-        "lv2-c12-r7": "ally-3",
-        "lv2-c12-r6": "ally-3",
-        "lv2-c12-r5": "ally-3",
-        "lv2-c12-r4": "ally-3",
-        "lv1-c13-r3": "ally-3",
-        "lv1-c13-r2": "ally-3",
-        "lv2-c12-r2": "ally-3",
-        "lv1-c12-r1": "ally-3",
-        "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv5-c8-r5": "ally-2",
-        "lv5-c6-r5": "ally-2",
-        "lv6-c8-r6": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
-        "lv5-c5-r6": "ally-2",
-        "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv4-c10-r7": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
       "capturePlan": {
-        "lv5-c5-r6": {
+        "lv4-c6-r4": {
           "order": 1,
-          "event": "17:00 МСК · захват города · Город 5 (E6)"
+          "event": "07:00 МСК · захват раскопа · Раскоп 4 (F4)"
+        },
+        "lv4-c8-r4": {
+          "order": 2,
+          "event": "08:00 МСК · захват раскопа · Раскоп 4 (H4)"
+        }
+      }
+    },
+    {
+      "date": "2026-12-16",
+      "label": "16.12 · GOP · 5 шаг(ов)",
+      "assignments": {
+        "lv1-c1-r2": "ally-6",
+        "lv1-c2-r1": "ally-6",
+        "lv2-c2-r2": "ally-6",
+        "lv2-c3-r2": "ally-6",
+        "lv1-c1-r4": "ally-6",
+        "lv1-c1-r5": "ally-6",
+        "lv1-c1-r7": "ally-13",
+        "lv2-c2-r3": "ally-6",
+        "lv2-c2-r4": "ally-6",
+        "lv2-c2-r5": "ally-6",
+        "lv2-c2-r6": "ally-6",
+        "lv2-c2-r7": "ally-1",
+        "lv2-c2-r8": "ally-1",
+        "lv1-c1-r11": "ally-14",
+        "lv2-c2-r12": "ally-14",
+        "lv2-c2-r11": "ally-1",
+        "lv2-c2-r10": "ally-1",
+        "lv2-c2-r9": "ally-1",
+        "lv2-c3-r12": "ally-1",
+        "lv2-c4-r12": "ally-1",
+        "lv2-c5-r12": "ally-1",
+        "lv1-c5-r13": "ally-9",
+        "lv2-c6-r12": "ally-1",
+        "lv1-c6-r13": "ally-5",
+        "lv1-c7-r13": "ally-5",
+        "lv2-c7-r12": "ally-1",
+        "lv2-c8-r12": "ally-5",
+        "lv1-c8-r13": "ally-5",
+        "lv2-c9-r12": "ally-5",
+        "lv1-c9-r13": "ally-5",
+        "lv2-c10-r12": "ally-5",
+        "lv1-c10-r13": "ally-4",
+        "lv1-c11-r13": "ally-4",
+        "lv1-c12-r13": "ally-4",
+        "lv1-c13-r13": "ally-4",
+        "lv2-c12-r12": "ally-4",
+        "lv2-c11-r12": "ally-5",
+        "lv1-c13-r12": "ally-7",
+        "lv1-c13-r11": "ally-7",
+        "lv1-c13-r10": "ally-8",
+        "lv1-c13-r9": "ally-8",
+        "lv2-c12-r11": "ally-4",
+        "lv2-c12-r10": "ally-4",
+        "lv2-c12-r9": "ally-4",
+        "lv2-c12-r8": "ally-8",
+        "lv1-c13-r8": "ally-10",
+        "lv1-c13-r7": "ally-10",
+        "lv1-c13-r6": "ally-10",
+        "lv1-c13-r5": "ally-10",
+        "lv1-c13-r4": "ally-10",
+        "lv2-c12-r7": "ally-3",
+        "lv2-c12-r6": "ally-3",
+        "lv2-c12-r5": "ally-3",
+        "lv2-c12-r4": "ally-3",
+        "lv1-c13-r3": "ally-3",
+        "lv1-c13-r2": "ally-3",
+        "lv2-c12-r2": "ally-3",
+        "lv1-c12-r1": "ally-3",
+        "lv1-c9-r1": "ally-11",
+        "lv6-c8-r6": "ally-2",
+        "lv5-c8-r5": "ally-2",
+        "lv4-c6-r4": "ally-2",
+        "lv5-c9-r6": "ally-2",
+        "lv5-c7-r5": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv4-c9-r4": "ally-2",
+        "lv5-c6-r5": "ally-2",
+        "lv4-c7-r4": "ally-2",
+        "lv4-c10-r7": "ally-2",
+        "lv3-c11-r5": "ally-2"
+      },
+      "notes": {},
+      "capturePlan": {
+        "lv5-c9-r7": {
+          "order": 1,
+          "event": "07:00 МСК · захват раскопа · Раскоп 5 (I7)"
+        },
+        "lv4-c6-r4": {
+          "order": 2,
+          "event": "09:00 МСК · захват раскопа · Раскоп 4 (F4)"
         },
         "lv5-c6-r5": {
-          "order": 2,
-          "event": "18:00 МСК · захват города · Город 5 (F5)"
+          "order": 3,
+          "event": "17:00 МСК · захват города · Город 5 (F5)"
         },
         "lv5-c8-r5": {
-          "order": 3,
-          "event": "19:00 МСК · захват города · Город 5 (H5)"
+          "order": 4,
+          "event": "18:00 МСК · захват города · Город 5 (H5)"
+        },
+        "lv5-c9-r6": {
+          "order": 5,
+          "event": "19:00 МСК · захват города · Город 5 (I6)"
         }
       }
     },
     {
       "date": "2026-12-17",
-      "label": "17.12 · GOP · без захватов",
+      "label": "17.12 · GOP · 4 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -1001,23 +1064,41 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv5-c8-r5": "ally-2",
-        "lv5-c6-r5": "ally-2",
         "lv6-c8-r6": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
-        "lv5-c5-r6": "ally-2",
-        "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv5-c8-r5": "ally-2",
+        "lv4-c6-r4": "ally-2",
+        "lv5-c9-r6": "ally-2",
+        "lv5-c9-r8": "ally-2",
+        "lv5-c7-r5": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv4-c9-r4": "ally-2",
+        "lv5-c8-r9": "ally-2",
+        "lv5-c6-r5": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
-      "capturePlan": {}
+      "capturePlan": {
+        "lv5-c9-r7": {
+          "order": 1,
+          "event": "07:00 МСК · захват раскопа · Раскоп 5 (I7)"
+        },
+        "lv4-c6-r4": {
+          "order": 2,
+          "event": "09:00 МСК · захват раскопа · Раскоп 4 (F4)"
+        },
+        "lv5-c9-r8": {
+          "order": 3,
+          "event": "17:00 МСК · захват города · Город 5 (I8)"
+        },
+        "lv5-c8-r9": {
+          "order": 4,
+          "event": "18:00 МСК · захват города · Город 5 (H9)"
+        }
+      }
     },
     {
       "date": "2026-12-18",
-      "label": "18.12 · GOP · без захватов",
+      "label": "18.12 · GOP · 3 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -1078,23 +1159,37 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv5-c8-r5": "ally-2",
-        "lv5-c6-r5": "ally-2",
         "lv6-c8-r6": "ally-2",
-        "lv4-c5-r4": "ally-2",
-        "lv4-c4-r5": "ally-2",
-        "lv5-c5-r6": "ally-2",
-        "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv5-c8-r5": "ally-2",
+        "lv5-c9-r7": "ally-2",
+        "lv5-c9-r6": "ally-2",
+        "lv5-c9-r8": "ally-2",
+        "lv5-c7-r9": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv5-c8-r9": "ally-2",
+        "lv5-c6-r9": "ally-2",
+        "lv5-c6-r5": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {},
-      "capturePlan": {}
+      "capturePlan": {
+        "lv5-c7-r9": {
+          "order": 1,
+          "event": "07:00 МСК · захват раскопа · Раскоп 5 (G9)"
+        },
+        "lv5-c9-r7": {
+          "order": 2,
+          "event": "08:00 МСК · захват раскопа · Раскоп 5 (I7)"
+        },
+        "lv5-c6-r9": {
+          "order": 3,
+          "event": "17:00 МСК · захват города · Город 5 (F9)"
+        }
+      }
     },
     {
       "date": "2026-12-19",
-      "label": "19.12 · GOP · 1 шаг(ов)",
+      "label": "19.12 · GOP · 3 шаг(ов)",
       "assignments": {
         "lv1-c1-r2": "ally-6",
         "lv1-c2-r1": "ally-6",
@@ -1155,24 +1250,33 @@
         "lv2-c12-r2": "ally-3",
         "lv1-c12-r1": "ally-3",
         "lv1-c9-r1": "ally-11",
-        "lv5-c7-r5": "ally-2",
-        "lv5-c8-r5": "ally-2",
-        "lv5-c6-r5": "ally-2",
         "lv6-c8-r6": "ally-2",
-        "lv4-c4-r5": "ally-2",
+        "lv5-c9-r7": "ally-2",
         "lv6-c7-r6": "ally-2",
-        "lv5-c5-r6": "ally-2",
-        "lv4-c7-r4": "ally-2",
-        "lv4-c4-r4": "ally-2",
-        "lv5-c5-r5": "ally-2"
+        "lv5-c9-r6": "ally-2",
+        "lv5-c9-r8": "ally-2",
+        "lv5-c7-r5": "ally-2",
+        "lv5-c9-r5": "ally-2",
+        "lv5-c8-r9": "ally-2",
+        "lv5-c6-r9": "ally-2",
+        "lv5-c6-r5": "ally-2",
+        "lv3-c11-r5": "ally-2"
       },
       "notes": {
         "lv6-c7-r6": "GOP · Lv.6 · Королевская цитадель (G6)",
         "lv6-c8-r6": "GOP · Lv.6 · Раскопки цитадели (H6)"
       },
       "capturePlan": {
-        "lv6-c7-r6": {
+        "lv5-c7-r5": {
           "order": 1,
+          "event": "07:00 МСК · захват раскопа · Раскоп 5 (G5)"
+        },
+        "lv5-c9-r7": {
+          "order": 2,
+          "event": "08:00 МСК · захват раскопа · Раскоп 5 (I7)"
+        },
+        "lv6-c7-r6": {
+          "order": 3,
           "event": "17:00 МСК · захват города · Город 6 (G6)"
         }
       }
